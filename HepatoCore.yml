@@ -4364,23 +4364,6 @@
         - C14STRr
         - r0780
   - !!omap
-    - id: MAR00102
-    - name: C160 Transport into the Mitochondria
-    - metabolites: !!omap
-      - MAM02411c: -1.0
-      - MAM02411m: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - gene_reaction_rule: ENSG00000178537
-    - notes: !!omap
-      - AUTHORS: PMID:14598172
-      - Confidence Level: '0'
-    - annotation: !!omap
-      - bigg.reaction: C160CRNt
-      - metanetx.reaction: MNXR96385
-      - sbo: SBO:0000185
-      - vmhreaction: C160CRNt
-  - !!omap
     - id: MAR00113
     - name: C-3 Sterol Dehydrogenase (4-Methylzymosterol)
     - metabolites: !!omap
@@ -4940,13 +4923,12 @@
       - vmhreaction: HMR_0605
   - !!omap
     - id: MAR00611
-    - name: Exchange of Hexadecanoate (N-C16:0)
+    - name: Exchange of palmitate
     - metabolites: !!omap
       - MAM02674e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -4956,13 +4938,12 @@
       - vmhreaction: EX_hdca[e]
   - !!omap
     - id: MAR00639
-    - name: Exchange of Octadecanoate (N-C18:0)
+    - name: Exchange of stearate
     - metabolites: !!omap
       - MAM02938e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -4972,13 +4953,12 @@
       - vmhreaction: EX_ocdca[e]
   - !!omap
     - id: MAR00650
-    - name: Exchange of Octadecenoate (N-C18:1)
+    - name: Exchange of oleate
     - metabolites: !!omap
       - MAM02646e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -5813,6 +5793,26 @@
       - vmhreaction:
         - C160CPT1
         - C160CPT2rbc
+  - !!omap
+    - id: MAR02629
+    - name: ''
+    - metabolites: !!omap
+      - MAM02348c: -1.0
+      - MAM02348m: 1.0
+      - MAM02411c: 1.0
+      - MAM02411m: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000149742 or ENSG00000175003 or ENSG00000178537 
+        or ENSG00000197119 or ENSG00000197208
+    - notes: !!omap
+      - AUTHORS: 
+          PMID:14598172;PMID:18406340;PMID:6361812;PMID:8132483;PMID:1735445;PMID:1988962;PMID:2351134;PMID:2355017;PMID:7892212PMID:9399886
+      - Confidence Level: '0'
+    - annotation: !!omap
+      - sbo: SBO:0000185
+      - tcdb: 2.A.29.8.3
+      - vmhreaction: r2435
   - !!omap
     - id: MAR02630
     - name: palmitoyl-CoA:L-carnitine O-palmitoyltransferase
@@ -10101,13 +10101,12 @@
         - G6PDH2r
   - !!omap
     - id: MAR09034
-    - name: ''
+    - name: Exchange of glucose
     - metabolites: !!omap
       - MAM01965e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10116,13 +10115,12 @@
       - vmhreaction: EX_glc_D[e]
   - !!omap
     - id: MAR09035
-    - name: ''
+    - name: Exchange of linoleate
     - metabolites: !!omap
       - MAM02387e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10131,13 +10129,12 @@
       - vmhreaction: EX_lnlc[e]
   - !!omap
     - id: MAR09036
-    - name: ''
+    - name: Exchange of linolenate
     - metabolites: !!omap
       - MAM02389e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10146,13 +10143,12 @@
       - vmhreaction: EX_lnlnca[e]
   - !!omap
     - id: MAR09038
-    - name: ''
+    - name: Exchange of histidine
     - metabolites: !!omap
       - MAM02125e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10161,13 +10157,12 @@
       - vmhreaction: EX_his_L[e]
   - !!omap
     - id: MAR09039
-    - name: ''
+    - name: Exchange of isoleucine
     - metabolites: !!omap
       - MAM02184e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10176,13 +10171,12 @@
       - vmhreaction: EX_ile_L[e]
   - !!omap
     - id: MAR09040
-    - name: ''
+    - name: Exchange of leucine
     - metabolites: !!omap
       - MAM02360e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10191,13 +10185,12 @@
       - vmhreaction: EX_leu_L[e]
   - !!omap
     - id: MAR09041
-    - name: ''
+    - name: Exchange of lysine
     - metabolites: !!omap
       - MAM02426e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10206,13 +10199,12 @@
       - vmhreaction: EX_lys_L[e]
   - !!omap
     - id: MAR09042
-    - name: ''
+    - name: Exchange of methionine
     - metabolites: !!omap
       - MAM02471e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10221,13 +10213,12 @@
       - vmhreaction: EX_met_L[e]
   - !!omap
     - id: MAR09043
-    - name: ''
+    - name: Exchange of phenylalanine
     - metabolites: !!omap
       - MAM02724e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10236,13 +10227,12 @@
       - vmhreaction: EX_phe_L[e]
   - !!omap
     - id: MAR09044
-    - name: ''
+    - name: Exchange of threonine
     - metabolites: !!omap
       - MAM02993e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10251,13 +10241,12 @@
       - vmhreaction: EX_thr_L[e]
   - !!omap
     - id: MAR09045
-    - name: ''
+    - name: Exchange of tryptophan
     - metabolites: !!omap
       - MAM03089e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10266,13 +10255,12 @@
       - vmhreaction: EX_trp_L[e]
   - !!omap
     - id: MAR09046
-    - name: ''
+    - name: Exchange of valine
     - metabolites: !!omap
       - MAM03135e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10281,13 +10269,12 @@
       - vmhreaction: EX_val_L[e]
   - !!omap
     - id: MAR09047
-    - name: ''
+    - name: Exchange of H2O
     - metabolites: !!omap
       - MAM02040e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10296,13 +10283,12 @@
       - vmhreaction: EX_h2o[e]
   - !!omap
     - id: MAR09048
-    - name: ''
+    - name: Exchange of O2
     - metabolites: !!omap
       - MAM02630e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10311,13 +10297,12 @@
       - vmhreaction: EX_o2[e]
   - !!omap
     - id: MAR09058
-    - name: ''
+    - name: Exchange of CO2
     - metabolites: !!omap
       - MAM01596e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10326,13 +10311,12 @@
       - vmhreaction: EX_co2[e]
   - !!omap
     - id: MAR09061
-    - name: ''
+    - name: Exchange of alanine
     - metabolites: !!omap
       - MAM01307e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10341,13 +10325,12 @@
       - vmhreaction: EX_ala_L[e]
   - !!omap
     - id: MAR09062
-    - name: ''
+    - name: Exchange of asparagine
     - metabolites: !!omap
       - MAM01369e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10356,13 +10339,12 @@
       - vmhreaction: EX_asn_L[e]
   - !!omap
     - id: MAR09063
-    - name: ''
+    - name: Exchange of glutamine
     - metabolites: !!omap
       - MAM01975e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10371,13 +10353,12 @@
       - vmhreaction: EX_gln_L[e]
   - !!omap
     - id: MAR09064
-    - name: ''
+    - name: Exchange of tyrosine
     - metabolites: !!omap
       - MAM03101e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10386,13 +10367,12 @@
       - vmhreaction: EX_tyr_L[e]
   - !!omap
     - id: MAR09065
-    - name: ''
+    - name: Exchange of cysteine
     - metabolites: !!omap
       - MAM01628e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10401,13 +10381,12 @@
       - vmhreaction: EX_cys_L[e]
   - !!omap
     - id: MAR09066
-    - name: ''
+    - name: Exchange of arginine
     - metabolites: !!omap
       - MAM01365e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10416,13 +10395,12 @@
       - vmhreaction: EX_arg_L[e]
   - !!omap
     - id: MAR09067
-    - name: ''
+    - name: Exchange of glycine
     - metabolites: !!omap
       - MAM01986e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10431,13 +10409,12 @@
       - vmhreaction: EX_gly[e]
   - !!omap
     - id: MAR09068
-    - name: ''
+    - name: Exchange of proline
     - metabolites: !!omap
       - MAM02770e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10446,13 +10423,12 @@
       - vmhreaction: EX_pro_L[e]
   - !!omap
     - id: MAR09069
-    - name: ''
+    - name: Exchange of serine
     - metabolites: !!omap
       - MAM02896e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10461,13 +10437,12 @@
       - vmhreaction: EX_ser_L[e]
   - !!omap
     - id: MAR09070
-    - name: ''
+    - name: Exchange of aspartate
     - metabolites: !!omap
       - MAM01370e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10476,13 +10451,12 @@
       - vmhreaction: EX_asp_L[e]
   - !!omap
     - id: MAR09071
-    - name: ''
+    - name: Exchange of glutamate
     - metabolites: !!omap
       - MAM01974e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10491,13 +10465,12 @@
       - vmhreaction: EX_glu_L[e]
   - !!omap
     - id: MAR09073
-    - name: ''
+    - name: Exchange of NH3
     - metabolites: !!omap
       - MAM02578e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10505,13 +10478,12 @@
       - sbo: SBO:0000627
   - !!omap
     - id: MAR09085
-    - name: ''
+    - name: Exchange of glycerol
     - metabolites: !!omap
       - MAM01983e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10520,13 +10492,12 @@
       - vmhreaction: EX_glyc[e]
   - !!omap
     - id: MAR09086
-    - name: ''
+    - name: Exchange of acetate
     - metabolites: !!omap
       - MAM01252e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10535,13 +10506,12 @@
       - vmhreaction: EX_ac[e]
   - !!omap
     - id: MAR09099
-    - name: ''
+    - name: Exchange of ethanol
     - metabolites: !!omap
       - MAM01796e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10550,13 +10520,12 @@
       - vmhreaction: EX_etoh[e]
   - !!omap
     - id: MAR09135
-    - name: ''
+    - name: Exchange of L-lactate
     - metabolites: !!omap
       - MAM02403e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10565,13 +10534,12 @@
       - vmhreaction: EX_lac_L[e]
   - !!omap
     - id: MAR09139
-    - name: ''
+    - name: Exchange of fructose
     - metabolites: !!omap
       - MAM01840e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - AUTHORS: PMID:9686924
       - Confidence Level: '0'
@@ -10581,13 +10549,12 @@
       - vmhreaction: EX_fru[e]
   - !!omap
     - id: MAR09285
-    - name: ''
+    - name: Exchange of cholesterol
     - metabolites: !!omap
       - MAM01450e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10597,13 +10564,12 @@
       - vmhreaction: EX_chsterol[e]
   - !!omap
     - id: MAR09438
-    - name: ''
+    - name: Exchange of urea
     - metabolites: !!omap
       - MAM03121e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10644,13 +10610,12 @@
       - vmhreaction: HMR_9728
   - !!omap
     - id: MAR09729
-    - name: ''
+    - name: Exchange of glycogen
     - metabolites: !!omap
       - MAM03161e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
-    - subsystem: Exchange/demand reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10778,6 +10743,26 @@
       - sbo: SBO:0000176
       - vmhreaction: FAS180
   - !!omap
+    - id: MAR11318
+    - name: Proton Diffusion
+    - metabolites: !!omap
+      - MAM02039c: 1.0
+      - MAM02039e: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+    - notes: !!omap
+      - AUTHORS: PMID:21749716
+      - Confidence Level: '0'
+    - annotation: !!omap
+      - bigg.reaction: Ht
+      - metanetx.reaction: MNXR100765
+      - rhea:
+        - '34982'
+        - '34979'
+      - sbo: SBO:0000185
+      - vmhreaction: The
+  - !!omap
     - id: MAR11885
     - name: Transport of Desmosterol, Endoplasmatic Reticulum, within 
         Lipoproteins
@@ -10799,11 +10784,11 @@
     - name: Htmi
     - metabolites: !!omap
       - MAM02039i: -1.0
+      - MAM02039m: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ENSG00000102078 or ENSG00000109424 or ENSG00000153291 
         or ENSG00000175564 or ENSG00000175567
-    - subsystem: Transport reactions
     - notes: !!omap
       - Confidence Level: '0'
     - annotation: !!omap
@@ -10974,6 +10959,8 @@
     - id: MARX0010
     - name: ''
     - metabolites: !!omap
+      - MAM02348c: 1.0
+      - MAM02348m: -1.0
       - MAMX0001c: 1.0
       - MAMX0001m: -1.0
     - lower_bound: -1000.0
@@ -20040,6 +20027,9 @@
       - sbo: SBO:0000243
       - uniprot: O75387
   - !!omap
+    - id: ENSG00000149742
+    - name: G_ENSG00000149742
+  - !!omap
     - id: ENSG00000149809
     - name: G_ENSG00000149809
     - annotation: !!omap
@@ -24141,6 +24131,9 @@
       - sbo: SBO:0000243
       - uniprot: Q86Y39
   - !!omap
+    - id: ENSG00000175003
+    - name: G_ENSG00000175003
+  - !!omap
     - id: ENSG00000175066
     - name: G_ENSG00000175066
     - annotation: !!omap
@@ -25174,6 +25167,9 @@
       - sbo: SBO:0000243
       - uniprot: P00325
   - !!omap
+    - id: ENSG00000197119
+    - name: G_ENSG00000197119
+  - !!omap
     - id: ENSG00000197142
     - name: G_ENSG00000197142
     - annotation: !!omap
@@ -25197,6 +25193,9 @@
       - ncbigene: '51703'
       - sbo: SBO:0000243
       - uniprot: Q9ULC5
+  - !!omap
+    - id: ENSG00000197208
+    - name: G_ENSG00000197208
   - !!omap
     - id: ENSG00000197241
     - name: G_ENSG00000197241
