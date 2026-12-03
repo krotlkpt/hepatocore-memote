@@ -28,8 +28,9 @@ fi
 # Generate the history report on the deployment branch.
 output="index.html"
 git checkout "${deployment}"
+git update-ref -d "refs/remotes/origin/${HEAD_REF}"
 echo "Generating updated history report '${output}'."
-memote report history --filename="${output}" --branches="${HEAD_REF}"
+memote report history --filename="${output}" 
 
 # Add, commit and push the files using the pre-configured origin remote.
 git add "${output}"
