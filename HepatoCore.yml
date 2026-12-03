@@ -7250,7 +7250,7 @@
       - MAM01690c: -1.0
       - MAM01842c: 1.0
       - MAM01981c: -1.0
-    - lower_bound: 0.0
+    - lower_bound: -1000.0
     - upper_bound: 1000.0
     - gene_reaction_rule: ENSG00000109107 or ENSG00000136872 or ENSG00000149925
     - notes: !!omap
@@ -10476,6 +10476,20 @@
     - annotation: !!omap
       - bigg.reaction: EX_nh4_e
       - sbo: SBO:0000627
+  - !!omap
+    - id: MAR09079
+    - name: Exchange of H+
+    - metabolites: !!omap
+      - MAM02039e: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+    - notes: !!omap
+      - Confidence Level: '0'
+    - annotation: !!omap
+      - bigg.reaction: EX_h_e
+      - sbo: SBO:0000627
+      - vmhreaction: EX_h[e]
   - !!omap
     - id: MAR09085
     - name: Exchange of glycerol
