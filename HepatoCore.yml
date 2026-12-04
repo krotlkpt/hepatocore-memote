@@ -4330,7 +4330,7 @@
     - gene_reaction_rule: ENSG00000015520
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR96700
@@ -4357,7 +4357,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11969204;PMID:16784888;PMID:7946524
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: C14STRr
@@ -4383,7 +4383,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10710235;PMID:14506130
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: C3STDH1Pr
@@ -4404,7 +4404,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CITtam
@@ -4429,7 +4429,7 @@
       - AUTHORS: 
           PMID:12883891;PMID:12856180;PMID:11023036;PMID:1554704;PMID:18021224;PMID:4553030;PMID:793184;PMID:8725559;PMID:8781017;PMID:12739169
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HDCAt
@@ -4458,7 +4458,7 @@
       - AUTHORS: 
           PMID:8584017;PMID:10548543;PMID:17379924;PMID:17681178;PMID:10548543
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FACOAL160
@@ -4483,7 +4483,7 @@
         or ENSG00000112304 or ENSG00000159445
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 3.1.2.2
@@ -4508,7 +4508,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16858612
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR105487
@@ -4530,7 +4530,7 @@
     - notes: !!omap
       - AUTHORS: PMID:9465114
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: DHCR71r
@@ -4555,7 +4555,7 @@
       - AUTHORS: 
           PMID:12883891;PMID:12856180;PMID:11023036;PMID:1554704;PMID:18021224;PMID:4553030;PMID:793184;PMID:8725559;PMID:8781017;PMID:12739169
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: STRDNCt
@@ -4582,7 +4582,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16858612
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR105489
@@ -4606,7 +4606,7 @@
       - AUTHORS: 
           PMID:12883891;PMID:12856180;PMID:11023036;PMID:1554704;PMID:18021224;PMID:4553030;PMID:793184;PMID:8725559;PMID:8781017;PMID:12739169
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: OCDCEAt
@@ -4633,7 +4633,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16858612
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR105488
@@ -4657,7 +4657,7 @@
       - AUTHORS: 
           PMID:12883891;PMID:12856180;PMID:11023036;PMID:1554704;PMID:18021224;PMID:4553030;PMID:793184;PMID:8725559;PMID:8781017;PMID:12739169
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LNLNCAt
@@ -4684,7 +4684,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16858612
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR105493
@@ -4708,7 +4708,7 @@
       - AUTHORS: 
           PMID:12883891;PMID:12856180;PMID:11023036;PMID:1554704;PMID:18021224;PMID:4553030;PMID:793184;PMID:8725559;PMID:8781017;PMID:12739169
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LNLCt
@@ -4735,7 +4735,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16858612
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR105490
@@ -4754,7 +4754,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10391219
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EBP1r
@@ -4778,7 +4778,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15845384;PMID:6316940
       - Confidence Level: '0'
-      - Pathway: GLYCEROL METABOLISM
+      - Pathway: glycerol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLYK
@@ -4806,7 +4806,7 @@
       - AUTHORS: 
           PMID:11716357;PMID:6753936;PMID:6815419;PMID:8916913;PMID:9693960
       - Confidence Level: '0'
-      - Pathway: GLYCEROL METABOLISM
+      - Pathway: glycerol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code:
@@ -4834,7 +4834,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12125098
       - Confidence Level: '0'
-      - Pathway: FRUCTOSE METABOLISM
+      - Pathway: fructose metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TRIOK
@@ -4859,7 +4859,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16460752;PMID:17045662;PMID:7772607
       - Confidence Level: '0'
-      - Pathway: GLYCEROL METABOLISM
+      - Pathway: glycerol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: G3PD1
@@ -4890,7 +4890,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16620771
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 2.3.1.51
@@ -4915,7 +4915,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15258914;PMID:8403799
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 3.1.3.4
@@ -4939,7 +4939,7 @@
         ENSG00000149091 or ENSG00000153933 or ENSG00000157680 or ENSG00000274588
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: DAGK_hs
@@ -4963,7 +4963,7 @@
     - notes: !!omap
       - AUTHORS: PMID:9789033
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code:
@@ -4983,7 +4983,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_hdca_e
@@ -5000,7 +5000,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_ocdca_e
@@ -5017,7 +5017,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_ocdcea_e
@@ -5043,7 +5043,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11812220;PMID:15224187
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 3.1.1.3
@@ -5069,7 +5069,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11812220;PMID:15224187
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 3.1.1.3
@@ -5091,7 +5091,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15272052;PMID:8526865;PMID:889853;PMID:9341166
       - Confidence Level: '0'
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 3.1.1.23
@@ -5118,8 +5118,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2565344;PMID:3035565
       - Confidence Level: '0'
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FAOXC160
@@ -5142,7 +5141,7 @@
       - AUTHORS: 
           PMID:11955283;PMID:2115809;PMID:2923620;PMID:3338458;PMID:340460;PMID:8401296;PMID:8549872;PMID:8579375;PMID:9171333;PMID:9244403;PMID:9559543;PMID:11385633
       - Confidence Level: '0'
-      - Pathway: GLYCEROL METABOLISM
+      - Pathway: glycerol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: G3PD2m
@@ -5194,7 +5193,7 @@
       - AUTHORS: 
           PMID:10064897;PMID:10806397;PMID:1121274;PMID:11330060;PMID:15733928;PMID:1679347;PMID:16927236;PMID:17236799;PMID:1735445;PMID:1979337;PMID:3194209;PMID:6131897;PMID:6378901;PMID:7911016;PMID:8241273
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ACACT1r
@@ -5222,7 +5221,7 @@
     - notes: !!omap
       - AUTHORS: PMID:4073493
       - Confidence Level: '0'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: Other
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: AACOAT
@@ -5252,7 +5251,7 @@
       - AUTHORS: 
           PMID:7913309;PMID:11087424;PMID:11108725;PMID:1358203;PMID:7893153
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HMGCOAS
@@ -5283,7 +5282,7 @@
       - AUTHORS: 
           PMID:10698924;PMID:11108725;PMID:12454262;PMID:3745272;PMID:3883347
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HMGCOAR
@@ -5314,7 +5313,7 @@
       - AUTHORS: 
           PMID:1377680;PMID:14730012;PMID:11108725;PMID:11111075;PMID:12121718;PMID:14730012;PMID:17180682;PMID:7904598
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: MEVK1x
@@ -5344,7 +5343,7 @@
       - AUTHORS: 
           PMID:16519518;PMID:14729858;PMID:10191291;PMID:11108725;PMID:12121718;PMID:14729858;PMID:17180682;PMID:8663599
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PMEVKx
@@ -5376,7 +5375,7 @@
       - AUTHORS: 
           PMID:8626466;PMID:11108725;PMID:12121718;PMID:12520181;PMID:12736493;PMID:12913254;PMID:14972328;PMID:15467276;PMID:17180682;PMID:8626466;PMID:9375384
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: DPMVDx
@@ -5402,7 +5401,7 @@
       - AUTHORS: 
           PMID:8806705;PMID:11108725;PMID:12121718;PMID:17180682;PMID:8806705
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: IPDDIx
@@ -5429,7 +5428,7 @@
       - AUTHORS: 
           PMID:10026212;PMID:9741684;PMID:16684881;PMID:11108725;PMID:12121718;PMID:17180682;PMID:7295734;PMID:8119922;PMID:8188698
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: DMATTx
@@ -5458,7 +5457,7 @@
       - AUTHORS: 
           PMID:10026212;PMID:9741684;PMID:16684881;PMID:11108725;PMID:12121718;PMID:17180682;PMID:7295734;PMID:8119922;PMID:8188698
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GRTTx
@@ -5491,7 +5490,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11756679;PMID:15507492;PMID:2669958
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: KAS8
@@ -5511,7 +5510,7 @@
     - notes: !!omap
       - AUTHORS: PMID:17925399;PMID:17925400;PMID:18830876;PMID:18830877
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LNSTLSr
@@ -5536,7 +5535,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10344195
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LSTO1r
@@ -5559,7 +5558,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11519011;PMID:15670717;PMID:7946524;PMID:9465114
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: DSMSTOLR
@@ -5590,7 +5589,7 @@
       - AUTHORS: 
           PMID:11790142;PMID:2060039;PMID:2549038;PMID:4387261;PMID:8155713;PMID:8328987
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ALDD2x
@@ -5622,7 +5621,7 @@
       - AUTHORS: 
           PMID:11479731;PMID:11087424;PMID:11108725;PMID:1358203;PMID:7893153
       - Confidence Level: '0'
-      - Pathway: KETONE BODIES
+      - Pathway: ketone bodies
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HMGCOASm
@@ -5649,7 +5648,7 @@
     - notes: !!omap
       - AUTHORS: PMID:8440722;PMID:164460;PMID:8440722
       - Confidence Level: '0'
-      - Pathway: KETONE BODIES
+      - Pathway: ketone bodies
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HMGLm
@@ -5673,7 +5672,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11879177
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PIter
@@ -5700,7 +5699,7 @@
     - notes: !!omap
       - AUTHORS: PMID:1964954
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: SQLEr
@@ -5722,7 +5721,7 @@
       - AUTHORS: 
           PMID:11108725;PMID:1527001;PMID:17180682;PMID:7864626;PMID:8509416
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r0170
@@ -5745,7 +5744,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10449533;PMID:1527001;PMID:7864626;PMID:8509416
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r0575
@@ -5773,7 +5772,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11969204;PMID:7946524
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LNS14DMr
@@ -5793,7 +5792,7 @@
     - notes: !!omap
       - AUTHORS: PMID:911815
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r0941
@@ -5817,7 +5816,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14770309;PMID:14770310
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r0947
@@ -5841,7 +5840,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14653780;PMID:6299366;PMID:7430141
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r1134
@@ -5863,7 +5862,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10544267;PMID:12732193;PMID:12829805
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r1135
@@ -5885,7 +5884,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11108725
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: r1146
@@ -5906,8 +5905,7 @@
       - AUTHORS: 
           PMID:1735445;PMID:1988962;PMID:2355017;PMID:6361812;PMID:7892212;PMID:14517221;PMID:9691089;PMID:11790793;PMID:14711372;PMID:11356169;PMID:9344464
       - Confidence Level: '0'
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: C160CPT1
@@ -5937,8 +5935,7 @@
       - AUTHORS: 
           PMID:14598172;PMID:18406340;PMID:6361812;PMID:8132483;PMID:1735445;PMID:1988962;PMID:2351134;PMID:2355017;PMID:7892212PMID:9399886
       - Confidence Level: '0'
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000185
@@ -5959,8 +5956,7 @@
       - AUTHORS: 
           PMID:1735445;PMID:1988962;PMID:2355017;PMID:6361812;PMID:7892212PMID:7711730
       - Confidence Level: '0'
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: C160CPT2
@@ -6041,7 +6037,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12788037;PMID:893420
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: OCBTm
@@ -6071,7 +6067,7 @@
       - AUTHORS: 
           PMID:12055339;PMID:518841;PMID:6194510;PMID:650761;PMID:652976;PMID:7776957
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ARGSS
@@ -6094,7 +6090,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11092456;PMID:12055339
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ARGSL
@@ -6118,7 +6114,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12055339;PMID:3583682;PMID:743206;PMID:9144563
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 3.5.3.1
@@ -6145,7 +6141,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172;PMID:18406340
       - Confidence Level: '0'
-      - Pathway: MALATE-ASPARTATE SHUTTLE (NADH IMPORT INTO MITO)
+      - Pathway: malate-aspartate shuttle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ASPGLUm
@@ -6167,7 +6163,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3207426;PMID:7499788;PMID:7719646
       - Confidence Level: '0'
-      - Pathway: MALATE-ASPARTATE SHUTTLE (NADH IMPORT INTO MITO)
+      - Pathway: malate-aspartate shuttle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ASPTAm
@@ -6191,7 +6187,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3207426;PMID:7499788;PMID:7719646
       - Confidence Level: '0'
-      - Pathway: MALATE-ASPARTATE SHUTTLE (NADH IMPORT INTO MITO)
+      - Pathway: malate-aspartate shuttle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ASPTA
@@ -6216,7 +6212,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14645240
       - Confidence Level: '0'
-      - Pathway: SERINE SYNTHESIS
+      - Pathway: serine synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PGCD
@@ -6240,7 +6236,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12633500;PMID:6089514
       - Confidence Level: '0'
-      - Pathway: SERINE SYNTHESIS
+      - Pathway: serine synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PSERT
@@ -6264,7 +6260,7 @@
     - notes: !!omap
       - AUTHORS: PMID:4307821
       - Confidence Level: '0'
-      - Pathway: SERINE SYNTHESIS
+      - Pathway: serine synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PSP_L
@@ -6294,7 +6290,7 @@
       - AUTHORS: 
           PMID:15897806;PMID:175068;PMID:2893372;PMID:3886433;PMID:4347313;PMID:7248316
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction:
@@ -6319,7 +6315,7 @@
     - notes: !!omap
       - AUTHORS: PMID:4433562
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL CYTOSOLIC METABOLISM (AROUND PYR and OTHER)
+      - Pathway: additional cytosolic metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: SERD_L
@@ -6345,7 +6341,7 @@
       - AUTHORS: 
           PMID:10064897;PMID:10806397;PMID:1121274;PMID:11330060;PMID:15733928;PMID:1679347;PMID:16927236;PMID:17236799;PMID:1735445;PMID:1979337;PMID:3194209;PMID:6131897;PMID:6378901;PMID:7911016;PMID:8241273;PMID:3709573
       - Confidence Level: '0'
-      - Pathway: KETONE BODIES
+      - Pathway: ketone bodies
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction:
@@ -6383,7 +6379,7 @@
       - AUTHORS: 
           PMID:11080211;PMID:1356223;PMID:14583610;PMID:16213501;PMID:7595668;PMID:8838581;PMID:9053810
       - Confidence Level: '0'
-      - Pathway: NITROGEN METABOLISM (INCL ALANINE UPTAKE)
+      - Pathway: nitrogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLNS
@@ -6436,7 +6432,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15663181;PMID:2088925;PMID:454616
       - Confidence Level: '0'
-      - Pathway: NITROGEN METABOLISM (INCL ALANINE UPTAKE)
+      - Pathway: nitrogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ALATA_L
@@ -6466,7 +6462,7 @@
       - AUTHORS: 
           PMID:10868354;PMID:12491384;PMID:12818203;PMID:14674758;PMID:15289102;PMID:15299346;PMID:15327949;PMID:15682493;PMID:15713978
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ALCD2x
@@ -6494,7 +6490,7 @@
     - gene_reaction_rule: ENSG00000117448
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ALCD2y
@@ -6519,7 +6515,7 @@
       - AUTHORS: 
           PMID:223665;PMID:4433565;PMID:4436332;PMID:6318818;PMID:6320876;PMID:8612650
       - Confidence Level: '0'
-      - Pathway: GLYCOGEN METABOLISM
+      - Pathway: glycogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GALUi
@@ -6540,7 +6536,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: H2O2tm
@@ -6580,7 +6576,7 @@
         or ENSG00000168748 or ENSG00000185015
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: SOME CYTOSOLIC PLUMBING
+      - Pathway: some cytosolic plumbing
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HCO3E
@@ -6607,7 +6603,7 @@
         ENSG00000166411
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ICDHxm
@@ -6633,7 +6629,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ATP MAINTENANCE
+      - Pathway: ATP maintenance
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ATPM
@@ -6658,7 +6654,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10542310;PMID:16300924
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PPAer
@@ -6685,7 +6681,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10542310;PMID:16300924
       - Confidence Level: '0'
-      - Pathway: SOME CYTOSOLIC PLUMBING
+      - Pathway: some cytosolic plumbing
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PPA
@@ -6710,7 +6706,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12054464;PMID:1657986
       - Confidence Level: '0'
-      - Pathway: ROS IN MITO
+      - Pathway: ros in mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CATm
@@ -6738,7 +6734,7 @@
       - AUTHORS: 
           PMID:16798851;PMID:1969292;PMID:211388;PMID:6182143;PMID:6244157
       - Confidence Level: '0'
-      - Pathway: SOME CYTOSOLIC PLUMBING
+      - Pathway: some cytosolic plumbing
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ADK1
@@ -6765,7 +6761,7 @@
     - notes: !!omap
       - AUTHORS: PMID:132087
       - Confidence Level: '0'
-      - Pathway: SOME CYTOSOLIC PLUMBING
+      - Pathway: some cytosolic plumbing
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NDPK2
@@ -6792,7 +6788,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11768308
       - Confidence Level: '0'
-      - Pathway: SOME CYTOSOLIC PLUMBING
+      - Pathway: some cytosolic plumbing
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NDPK1
@@ -6819,7 +6815,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11768308
       - Confidence Level: '0'
-      - Pathway: OTHER TCA AND MITO REACTIONS (ANAPLEROTIC, ETC ...)
+      - Pathway: other tca and mitochondria reactions
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NDPK1m
@@ -6846,7 +6842,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11101685;PMID:7572345
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PRPPS
@@ -6874,7 +6870,7 @@
       - AUTHORS: 
           PMID:15989682;PMID:16171388;PMID:1935931;PMID:4407365;PMID:4778267;PMID:7757881;PMID:8106447
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL CYTOSOLIC METABOLISM (AROUND PYR and OTHER)
+      - Pathway: additional cytosolic metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ME2
@@ -6902,7 +6898,7 @@
       - AUTHORS: 
           PMID:15989682;PMID:16171388;PMID:1935931;PMID:4407365;PMID:4778267;PMID:7757881;PMID:8106447
       - Confidence Level: '0'
-      - Pathway: OTHER TCA AND MITO REACTIONS (ANAPLEROTIC, ETC ...)
+      - Pathway: other tca and mitochondria reactions
       - comment: takes place at low levels!, cytosol more relevant
       - in_metatlas: 'True'
     - annotation: !!omap
@@ -6931,7 +6927,7 @@
       - AUTHORS: 
           PMID:11322891;PMID:12545200;PMID:16951743;PMID:34392;PMID:6151837;PMID:7696329
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ACOAH
@@ -6959,7 +6955,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10843999;PMID:11150295;PMID:2884217;PMID:4737256;PMID:5995
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ACS
@@ -6987,7 +6983,7 @@
       - AUTHORS: 
           PMID:11851336;PMID:14505680;PMID:728402;PMID:8325643;PMID:8645161
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL CYTOSOLIC METABOLISM (AROUND PYR and OTHER)
+      - Pathway: additional cytosolic metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PEPCK_re
@@ -7014,7 +7010,7 @@
       - AUTHORS: 
           PMID:101148;PMID:10455107;PMID:15003260;PMID:4180063;PMID:4731972;PMID:5578610;PMID:9869665
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: MCD
@@ -7044,7 +7040,7 @@
       - AUTHORS: 
           PMID:12427732;PMID:2229017;PMID:25178;PMID:28781;PMID:4209402;PMID:6882790;PMID:7437054
       - Confidence Level: '0'
-      - Pathway: ROS REMOVAL
+      - Pathway: ROS removal
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GTHPi
@@ -7074,7 +7070,7 @@
       - AUTHORS: 
           PMID:10708558;PMID:10781871;PMID:1154381;PMID:12821209;PMID:237922;PMID:3003504;PMID:31912;PMID:4380255;PMID:6170346;PMID:8981046;PMID:9621574
       - Confidence Level: '0'
-      - Pathway: ROS REMOVAL
+      - Pathway: ROS removal
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GTHOr
@@ -7101,7 +7097,7 @@
     - notes: !!omap
       - AUTHORS: PMID:6625603;PMID:7305925
       - Confidence Level: '0'
-      - Pathway: MALATE-ASPARTATE SHUTTLE (NADH IMPORT INTO MITO)
+      - Pathway: malate-aspartate shuttle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: MDH
@@ -7126,7 +7122,7 @@
     - notes: !!omap
       - AUTHORS: PMID:6625603;PMID:7305925
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: MDHm
@@ -7155,7 +7151,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12437512;PMID:7918683
       - Confidence Level: '0'
-      - Pathway: OTHER TCA AND MITO REACTIONS (ANAPLEROTIC, ETC ...)
+      - Pathway: other tca and mitochondria reactions
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PCm
@@ -7185,7 +7181,7 @@
       - Confidence Level: '0'
       - NOTES: 'Essentials of Medical Biochemistry: With Clinical Cases (2011) page
           130, ISBN:978008091688'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - comment: "reversible in metabolicatlas.org, \nirreversible because: \nhttps://github.com/SysBioChalmers/Human-GEM/issues/673"
       - in_metatlas: 'True'
     - annotation: !!omap
@@ -7217,7 +7213,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2943604;PMID:3422742;PMID:3956747;PMID:9765291
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: SUCOAS1m
@@ -7247,7 +7243,7 @@
     - notes: !!omap
       - AUTHORS: PMID:1371749;PMID:7417478
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL CYTOSOLIC METABOLISM (AROUND PYR and OTHER)
+      - Pathway: additional cytosolic metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ACITL
@@ -7276,7 +7272,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2943604;PMID:3956747;PMID:9765291
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: SUCOASm
@@ -7303,7 +7299,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10676873;PMID:3207422;PMID:32160276
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 1.2.4.2
@@ -7327,7 +7323,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10216162;PMID:12223207
       - Confidence Level: '0'
-      - Pathway: OTHER TCA AND MITO REACTIONS (ANAPLEROTIC, ETC ...)
+      - Pathway: other tca and mitochondria reactions
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: THD1m
@@ -7359,7 +7355,7 @@
     - notes: !!omap
       - AUTHORS: PMID:7506254;PMID:7688733
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PFK26
@@ -7383,7 +7379,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2996495;PMID:7833921
       - Confidence Level: '0'
-      - Pathway: FRUCTOSE METABOLISM
+      - Pathway: fructose metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: KHK
@@ -7406,7 +7402,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12750891
       - Confidence Level: '0'
-      - Pathway: FRUCTOSE METABOLISM
+      - Pathway: fructose metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FRUt1r
@@ -7425,7 +7421,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14690456;PMID:14988808;PMID:15234337;PMID:2843500
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: RPI
@@ -7450,7 +7446,7 @@
     - notes: !!omap
       - AUTHORS: PMID:5114731;PMID:5655259;PMID:6054986
       - Confidence Level: '0'
-      - Pathway: FRUCTOSE METABOLISM
+      - Pathway: fructose metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FBA2
@@ -7475,7 +7471,7 @@
     - notes: !!omap
       - AUTHORS: PMID:1009117;PMID:7154942
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PYK
@@ -7500,7 +7496,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3536714;PMID:7357031
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ENO
@@ -7523,7 +7519,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2840859;PMID:6322090;PMID:9688259
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PGM
@@ -7547,7 +7543,7 @@
     - notes: !!omap
       - AUTHORS: PMID:367367;PMID:4203909
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PGK
@@ -7573,7 +7569,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12027953;PMID:14993695;PMID:3370218;PMID:7144574
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GAPD
@@ -7598,7 +7594,7 @@
       - AUTHORS: 
           PMID:10641038;PMID:10797566;PMID:12417303;PMID:12676688;PMID:1392515;PMID:2752067
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FBA
@@ -7622,7 +7618,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15295071;PMID:214743;PMID:3032541
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FBP
@@ -7649,7 +7645,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12049998;PMID:5667967
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PFK
@@ -7673,7 +7669,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2272676;PMID:2843500
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PGI
@@ -7701,7 +7697,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12042361;PMID:17045662;PMID:7449128;PMID:9927705
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LDH_L
@@ -7724,7 +7720,7 @@
       - AUTHORS: 
           PMID:1168838;PMID:15262334;PMID:15522269;PMID:1959537;PMID:2339591
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TPI
@@ -7750,7 +7746,7 @@
     - notes: !!omap
       - AUTHORS: PMID:16906315;PMID:7061426;PMID:7150652;PMID:8717435
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HEX1
@@ -7775,7 +7771,7 @@
     - notes: !!omap
       - AUTHORS: PMID:600270
       - Confidence Level: '0'
-      - Pathway: GLYCOGEN METABOLISM
+      - Pathway: glycogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PGMT
@@ -7806,7 +7802,7 @@
       - AUTHORS: 
           PMID:234468;PMID:2495942;PMID:2843500;PMID:3089282;PMID:5141430;PMID:7115375;PMID:7154948;PMID:9924800
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TKT2
@@ -7830,7 +7826,7 @@
     - notes: !!omap
       - AUTHORS: PMID:7287666
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FUMm
@@ -7853,7 +7849,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15263083;PMID:16511074
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 4.2.1.3
@@ -7882,7 +7878,7 @@
       - AUTHORS: 
           PMID:1639787;PMID:3355176;PMID:3705199;PMID:475768;PMID:719045;PMID:7686368;PMID:8608144;PMID:8679568
       - Confidence Level: '0'
-      - Pathway: KETONE BODIES
+      - Pathway: ketone bodies
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: BDHm
@@ -7912,7 +7908,7 @@
       - Confidence Level: '0'
       - NOTES: Harpers illustrated Biochemistry (2009) 28th edition pages 
           174-183, ISBN:9781282335806
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GND
@@ -7936,7 +7932,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15234337;PMID:234468;PMID:2843500
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: RPE
@@ -7961,7 +7957,7 @@
     - notes: !!omap
       - AUTHORS: PMID:13385248;PMID:2495942
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TKT1
@@ -7988,7 +7984,7 @@
       - AUTHORS: 
           PMID:12101013;PMID:12485600;PMID:1662952;PMID:6291517;PMID:6321405;PMID:6935637
       - Confidence Level: '0'
-      - Pathway: GLUCONEOGENESIS BYPASS
+      - Pathway: Gluconeogenesis bypass
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction:
@@ -8019,7 +8015,7 @@
     - notes: !!omap
       - AUTHORS: PMID:8549825
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TALA
@@ -8041,7 +8037,7 @@
     - notes: !!omap
       - AUTHORS: PMID:15263083;PMID:16511074
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 4.2.1.3
@@ -8066,7 +8062,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3858849;PMID:3932573;PMID:6852020;PMID:971315
       - Confidence Level: '0'
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PGL
@@ -8091,7 +8087,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2843227
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction:
@@ -8127,7 +8123,7 @@
       - AUTHORS: 
           PMID:11245921;PMID:12379646;PMID:15170386;PMID:15581487;PMID:16316985;PMID:2837207
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FBP26
@@ -8156,7 +8152,7 @@
       - AUTHORS: 
           PMID:14598172;PMID:17173541;PMID:18406340;PMID:10585886;PMID:4424886;PMID:4441366;PMID:5099217;PMID:8329439
       - Confidence Level: '0'
-      - Pathway: MALATE-ASPARTATE SHUTTLE (NADH IMPORT INTO MITO)
+      - Pathway: malate-aspartate shuttle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: AKGMALtm
@@ -8179,7 +8175,7 @@
       - AUTHORS: 
           PMID:14598172;PMID:17173541;PMID:18406340;PMID:10585886;PMID:4424886;PMID:4441366;PMID:5099217;PMID:8329439
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR105394
@@ -8198,7 +8194,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11879177;PMID:12062448
       - Confidence Level: '0'
-      - Pathway: GLUCONEOGENESIS BYPASS
+      - Pathway: Gluconeogenesis bypass
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: G6Pter
@@ -8225,7 +8221,7 @@
       - AUTHORS: 
           PMID:14598172;PMID:10585886;PMID:4424886;PMID:4441366;PMID:5099217;PMID:8329439
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - comment: reversed direction (https://doi.org/10.1074/jbc.M503152200)
       - in_metatlas: 'True'
     - annotation: !!omap
@@ -8246,7 +8242,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072
       - Confidence Level: '0'
-      - Pathway: NITROGEN METABOLISM (INCL ALANINE UPTAKE)
+      - Pathway: nitrogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NH4t3r
@@ -8264,7 +8260,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR101950
@@ -8281,7 +8277,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072;PMID:4684694
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: H2Oter
@@ -8305,7 +8301,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072;PMID:4684694
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: H2Ot
@@ -8327,7 +8323,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072;PMID:4684694
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: H2Otm
@@ -8348,7 +8344,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: O2ter
@@ -8366,7 +8362,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: O2t
@@ -8384,7 +8380,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: O2tm
@@ -8403,7 +8399,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072;PMID:911815
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CO2tg
@@ -8422,7 +8418,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072;PMID:911815
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CO2t
@@ -8441,7 +8437,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3888072;PMID:911815
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CO2tm
@@ -8463,7 +8459,7 @@
     - notes: !!omap
       - AUTHORS: PMID:22628558;PMID:27317664
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PYRt2m
@@ -8487,7 +8483,7 @@
       - AUTHORS: 
           PMID:12107270;PMID:12739169;PMID:12829793;PMID:17173541;PMID:17245649;PMID:18305372;PMID:18375207;PMID:8476015;PMID:8557697;PMID:9651205;PMID:9786900
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ACt2r
@@ -8510,7 +8506,7 @@
       - AUTHORS: 
           PMID:11300510;PMID:16171773;PMID:18288723;PMID:3768436;PMID:911815
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FORtr
@@ -8533,7 +8529,7 @@
       - AUTHORS: 
           PMID:10505683;PMID:10747366;PMID:11546670;PMID:12571750;PMID:12856182;PMID:8514890;PMID:9124577
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: UREAt
@@ -8558,7 +8554,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CITtbm
@@ -8580,7 +8576,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR96755
@@ -8601,7 +8597,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12739169;PMID:18305372
       - Confidence Level: '0'
-      - Pathway: KETONE BODIES
+      - Pathway: ketone bodies
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ACACt2m
@@ -8620,7 +8616,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ETHANOL METABOLISM
+      - Pathway: ethanol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ETOHt
@@ -8643,7 +8639,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: KETONE BODIES
+      - Pathway: ketone bodies
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: BHBtm
@@ -8662,7 +8658,7 @@
       - AUTHORS: 
           PMID:11780753;PMID:11780754;PMID:11882499;PMID:16314530;PMID:16669350;PMID:9770484
       - Confidence Level: '0'
-      - Pathway: GLUCONEOGENESIS BYPASS
+      - Pathway: Gluconeogenesis bypass
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLCter
@@ -8686,7 +8682,7 @@
       - AUTHORS: 
           PMID:11780753;PMID:11780754;PMID:11882499;PMID:16314530;PMID:16669350;PMID:9770484
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLCt2
@@ -8710,7 +8706,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172;PMID:18406340;PMID:2670944;PMID:8132483
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PIt2m
@@ -8731,7 +8727,7 @@
       - AUTHORS: 
           PMID:17466261;PMID:7718542;PMID:10049700;PMID:10072483;PMID:10391915;PMID:10574970;PMID:11004451;PMID:11311135;PMID:11389679;PMID:11557028;PMID:11564694;PMID:11742812;PMID:11827462;PMID:12117417;PMID:12824232;PMID:14574404;PMID:14770310;PMID:7690540;PMID:9751058;PMID:9759917;PMID:12883891;PMID:16288981;PMID:1904693;PMID:4424190;PMID:6432599;PMID:9868191;PMID:15465786;PMID:16082501
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ARGt5r
@@ -8758,7 +8754,7 @@
       - AUTHORS: 
           PMID:14770310;PMID:11004451;PMID:15465786;PMID:16082501;PMID:17466261;PMID:7718542;PMID:10049700;PMID:10072483;PMID:10391915;PMID:10574970;PMID:11311135;PMID:11389679;PMID:11557028;PMID:11564694;PMID:11742812;PMID:11827462;PMID:12117417;PMID:12824232;PMID:14574404;PMID:7690540;PMID:9751058;PMID:9759917;PMID:12883891;PMID:16288981;PMID:1904693;PMID:4424190;PMID:6432599;PMID:9868191
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: HIStiDF
@@ -8785,7 +8781,7 @@
       - AUTHORS: 
           PMID:17466261;PMID:7718542;PMID:10049700;PMID:10072483;PMID:10391915;PMID:10574970;PMID:11004451;PMID:11311135;PMID:11389679;PMID:11557028;PMID:11564694;PMID:11742812;PMID:11827462;PMID:12117417;PMID:12824232;PMID:14574404;PMID:14770310;PMID:7690540;PMID:9751058;PMID:9759917;PMID:12883891;PMID:16288981;PMID:1904693;PMID:4424190;PMID:6432599;PMID:9868191;PMID:15465786;PMID:16082501
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LYSt5r
@@ -8812,7 +8808,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TYRt
@@ -8840,7 +8836,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLYt2r
@@ -8866,7 +8862,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: NITROGEN METABOLISM (INCL ALANINE UPTAKE)
+      - Pathway: nitrogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ALAt2r
@@ -8893,7 +8889,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR100259
@@ -8919,7 +8915,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR104354
@@ -8945,7 +8941,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: TRPt
@@ -8972,7 +8968,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PHEtec
@@ -8999,7 +8995,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CYStec
@@ -9026,7 +9022,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: LEUtec
@@ -9053,7 +9049,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR96069
@@ -9079,7 +9075,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: VALtec
@@ -9106,7 +9102,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR104852
@@ -9132,7 +9128,7 @@
       - AUTHORS: 
           PMID:12930836;PMID:16288981;PMID:911815;PMID:10049700;PMID:10574970;PMID:11389679;PMID:11557028;PMID:11564694;PMID:12824232;PMID:14574404
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ILEtec
@@ -9157,7 +9153,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11004451;PMID:2015813
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLNtm
@@ -9178,7 +9174,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172;PMID:8132483
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLUt2m
@@ -9201,7 +9197,7 @@
     - gene_reaction_rule: ENSG00000134684
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.1
@@ -9225,7 +9221,7 @@
     - gene_reaction_rule: ENSG00000090861
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.7
@@ -9249,7 +9245,7 @@
     - gene_reaction_rule: ENSG00000113643
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.19
@@ -9273,7 +9269,7 @@
     - gene_reaction_rule: ENSG00000134440
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.22
@@ -9297,7 +9293,7 @@
     - gene_reaction_rule: ENSG00000115866
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.12
@@ -9321,7 +9317,7 @@
     - gene_reaction_rule: ENSG00000110619
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.16
@@ -9345,7 +9341,7 @@
     - gene_reaction_rule: ENSG00000172053
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.18
@@ -9369,7 +9365,7 @@
     - gene_reaction_rule: ENSG00000136628
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.17
@@ -9393,7 +9389,7 @@
     - gene_reaction_rule: ENSG00000106105
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.14
@@ -9419,7 +9415,7 @@
     - gene_reaction_rule: ENSG00000170445
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.21
@@ -9443,7 +9439,7 @@
     - gene_reaction_rule: ENSG00000196305
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.5
@@ -9467,7 +9463,7 @@
     - gene_reaction_rule: ENSG00000133706
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.4
@@ -9491,7 +9487,7 @@
     - gene_reaction_rule: ENSG00000065427
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.6
@@ -9515,7 +9511,7 @@
     - gene_reaction_rule: ENSG00000166986
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.10
@@ -9539,7 +9535,7 @@
     - gene_reaction_rule: ENSG00000116120 and ENSG00000179115
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.20
@@ -9563,7 +9559,7 @@
     - gene_reaction_rule: ENSG00000136628
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.15
@@ -9587,7 +9583,7 @@
     - gene_reaction_rule: ENSG00000031698
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.11
@@ -9611,7 +9607,7 @@
     - gene_reaction_rule: ENSG00000113407
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.3
@@ -9635,7 +9631,7 @@
     - gene_reaction_rule: ENSG00000140105
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.2
@@ -9659,7 +9655,7 @@
     - gene_reaction_rule: ENSG00000204394
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.1.1.9
@@ -9723,7 +9719,7 @@
     - gene_reaction_rule: ENSG00000130203
     - notes: !!omap
       - Confidence Level: '2'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000176
@@ -9741,7 +9737,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM NUCLEUS
+      - Pathway: additional transport to/from nucleus
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR103112
@@ -9758,7 +9754,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM NUCLEUS
+      - Pathway: additional transport to/from nucleus
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CTPtn
@@ -9800,7 +9796,7 @@
       - AUTHORS: 
           PMID:12739169;PMID:18305372;PMID:11101640;PMID:23935841;PMID:31719150
       - Confidence Level: '0'
-      - Pathway: GLYCOLYSIS
+      - Pathway: Glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: L_LACt2r
@@ -9823,7 +9819,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR106267
@@ -9846,7 +9842,7 @@
     - notes: !!omap
       - AUTHORS: PMID:14598172
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000185
@@ -9866,7 +9862,7 @@
     - notes: !!omap
       - AUTHORS: PMID:1459;PMID:18406340;PMID:8132483;PMID:14598172
       - Confidence Level: '0'
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ATPtm
@@ -9892,7 +9888,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12748860
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ALAt2r
@@ -9915,7 +9911,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12748860
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: PROt2r
@@ -9938,7 +9934,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12748860
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - metanetx.reaction: MNXR104352
@@ -9960,7 +9956,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2643922
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GCC2cm
@@ -9986,7 +9982,7 @@
     - notes: !!omap
       - AUTHORS: PMID:12108679;PMID:14741190
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 2.3.1.12
@@ -10011,7 +10007,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10676873;PMID:32160276
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 1.2.4.2
@@ -10035,7 +10031,7 @@
     - notes: !!omap
       - AUTHORS: PMID:8076640;PMID:9620315;PMID:32160276
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 2.3.1.61
@@ -10064,7 +10060,7 @@
     - notes: !!omap
       - AUTHORS: PMID:34428349
       - Confidence Level: '0'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FADH2ETC
@@ -10093,7 +10089,7 @@
     - notes: !!omap
       - AUTHORS: PMID:3030416
       - Confidence Level: '2'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CYOOm2i
@@ -10126,7 +10122,7 @@
     - notes: !!omap
       - AUTHORS: PMID:2687158
       - Confidence Level: '2'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ATPS4m
@@ -10169,7 +10165,7 @@
     - notes: !!omap
       - AUTHORS: PMID:459885
       - Confidence Level: '2'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CYOR_u10mi
@@ -10210,7 +10206,7 @@
     - notes: !!omap
       - AUTHORS: PMID:27626371;PMID:12611891
       - Confidence Level: '4'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NADH2_u10mi
@@ -10247,7 +10243,7 @@
         ENSG00000186141 and ENSG00000186184
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: RNA SYNTHESIS
+      - Pathway: RNA synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code:
@@ -10274,7 +10270,7 @@
     - gene_reaction_rule: ENSG00000278540
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.3.4.14
@@ -10295,7 +10291,7 @@
     - gene_reaction_rule: ENSG00000278540
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 6.4.1.2
@@ -10314,7 +10310,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NADPtru
@@ -10332,7 +10328,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM ER
+      - Pathway: additional transport to/from ER
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: NADPHtru
@@ -10350,7 +10346,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM NUCLEUS
+      - Pathway: additional transport to/from nucleus
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: ATPtn
@@ -10368,7 +10364,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM NUCLEUS
+      - Pathway: additional transport to/from nucleus
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GTPtn
@@ -10393,7 +10389,7 @@
         ENSG00000198088 or ENSG00000213024
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM NUCLEUS
+      - Pathway: additional transport to/from nucleus
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000185
@@ -10411,7 +10407,7 @@
     - gene_reaction_rule: ENSG00000112096
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ROS IN MITO
+      - Pathway: ros in mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: SPODMm
@@ -10437,7 +10433,7 @@
     - gene_reaction_rule: ENSG00000021826
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: UREA CYCLE
+      - Pathway: urea cycle
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CBPter
@@ -10461,7 +10457,7 @@
         (ENSG00000163114 and ENSG00000168291)
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 1.2.4.1
@@ -10482,7 +10478,7 @@
     - gene_reaction_rule: ENSG00000136010 or ENSG00000144908
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: SOME CYTOSOLIC PLUMBING
+      - Pathway: some cytosolic plumbing
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FE2tm
@@ -10506,7 +10502,7 @@
     - notes: !!omap
       - Confidence Level: '0'
       - NOTES: required for cholesterol synthesis in E.R.
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FRDPtcr
@@ -10531,7 +10527,7 @@
       - Confidence Level: '0'
       - NOTES: Harpers illustrated Biochemistry (2009) 28th edition pages 
           174-183, ISBN:9781282335806
-      - Pathway: PENTOSE PHOSPHATE PATHWAY + PRPP as precursor
+      - Pathway: pentose phosphate pathway
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction:
@@ -10555,7 +10551,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_glc__D_e
@@ -10571,7 +10567,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_lnlc_e
@@ -10587,7 +10583,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_lnlnca_e
@@ -10603,7 +10599,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_his__L_e
@@ -10619,7 +10615,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_ile__L_e
@@ -10635,7 +10631,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_leu__L_e
@@ -10651,7 +10647,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_lys__L_e
@@ -10667,7 +10663,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_met__L_e
@@ -10683,7 +10679,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_phe__L_e
@@ -10699,7 +10695,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_thr__L_e
@@ -10715,7 +10711,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_trp__L_e
@@ -10731,7 +10727,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_val__L_e
@@ -10747,7 +10743,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_h2o_e
@@ -10763,7 +10759,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_o2_e
@@ -10779,7 +10775,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_co2_e
@@ -10795,7 +10791,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_ala__L_e
@@ -10811,7 +10807,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_asn__L_e
@@ -10827,7 +10823,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_gln__L_e
@@ -10843,7 +10839,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_tyr__L_e
@@ -10859,7 +10855,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_cys__L_e
@@ -10875,7 +10871,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_arg__L_e
@@ -10891,7 +10887,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_gly_e
@@ -10907,7 +10903,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_pro__L_e
@@ -10923,7 +10919,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_ser__L_e
@@ -10939,7 +10935,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_asp__L_e
@@ -10955,7 +10951,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_glu__L_e
@@ -10971,7 +10967,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_nh4_e
@@ -10986,7 +10982,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_h_e
@@ -11002,7 +10998,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_glyc_e
@@ -11018,7 +11014,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_ac_e
@@ -11034,7 +11030,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_etoh_e
@@ -11050,7 +11046,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_lac__L_e
@@ -11067,7 +11063,7 @@
     - notes: !!omap
       - AUTHORS: PMID:9686924
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_fru_e
@@ -11083,7 +11079,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_cl_e
@@ -11100,7 +11096,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: EX_utp_e
@@ -11120,7 +11116,7 @@
         or ENSG00000173281
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: GLYCOGEN METABOLISM
+      - Pathway: glycogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - ec-code: 2.4.1.11
@@ -11151,7 +11147,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TRANSPORT EXTERNAL
+      - Pathway: transport external
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000627
@@ -11170,7 +11166,7 @@
     - notes: !!omap
       - AUTHORS: PMID:11015561;PMID:11130979;PMID:17267261;PMID:6704422
       - Confidence Level: '0'
-      - Pathway: NITROGEN METABOLISM (INCL ALANINE UPTAKE)
+      - Pathway: nitrogen metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: GLUNm
@@ -11198,7 +11194,7 @@
         or ENSG00000165272
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: GLYCEROL METABOLISM
+      - Pathway: glycerol metabolism
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: H2OGLYAQPt
@@ -11254,7 +11250,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: PROTEIN SYNTHESIS
+      - Pathway: protein synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000176
@@ -11277,7 +11273,7 @@
     - notes: !!omap
       - AUTHORS: PMID:22041191
       - Confidence Level: '0'
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FAS180
@@ -11297,7 +11293,7 @@
     - notes: !!omap
       - AUTHORS: PMID:21749716
       - Confidence Level: '0'
-      - Pathway: ADDITIONAL TRANSPORT TO/FROM EXTERNAL
+      - Pathway: additional transport to/from external
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: Ht
@@ -11320,7 +11316,7 @@
     - notes: !!omap
       - AUTHORS: PMID:10998465
       - Confidence Level: '0'
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: DSMSTEROLtr
@@ -11338,7 +11334,7 @@
         or ENSG00000175564 or ENSG00000175567
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: Htmi
@@ -11368,7 +11364,7 @@
     - notes: !!omap
       - Confidence Level: '2'
       - NOTES: This is ROS version of Complex IV, and blocked by default
-      - Pathway: ELECTRON TRANSPORT CHAIN
+      - Pathway: electron transport chain
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: CYOOm3i
@@ -11396,7 +11392,7 @@
     - notes: !!omap
       - AUTHORS: PMID:25836925
       - Confidence Level: '2'
-      - Pathway: RNA SYNTHESIS
+      - Pathway: RNA synthesis
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000185
@@ -11415,7 +11411,7 @@
         ENSG00000150768)
     - notes: !!omap
       - Confidence Level: '0'
-      - Pathway: TCA CYCLE AND MITOCHONDRIA
+      - Pathway: tca cycle and mitochondria
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000176
@@ -11430,7 +11426,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: GLYCOGEN METABOLISM
+      - Pathway: glycogen metabolism
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0003
@@ -11446,7 +11442,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0004
@@ -11462,7 +11458,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: FATTY ACID METABOLISM (SYNTHESIS)
+      - Pathway: fatty acid metabolism (synthesis)
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0005
@@ -11476,7 +11472,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0006
@@ -11490,7 +11486,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: TAG SYNTHESIS (CHECK REDUNDANCIES)
+      - Pathway: tag synthesis
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0007
@@ -11504,7 +11500,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: TOWARDS CHOLESTEROL AND CE
+      - Pathway: towards cholesterol and ce
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0008
@@ -11518,8 +11514,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0009
@@ -11533,8 +11528,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0010
@@ -11548,8 +11542,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0011
@@ -11567,8 +11560,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: BETA OXIDATION (CHECK ANTIPORTER AND REDUNDANCY, POOL VS. 
-          SINGLE)
+      - Pathway: beta oxidation
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0012
@@ -11584,7 +11576,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: LIPID DROPLETS
+      - Pathway: lipid droplets
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0013
@@ -11600,7 +11592,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: LIPID DROPLETS
+      - Pathway: lipid droplets
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0014
@@ -11646,7 +11638,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: RNA SYNTHESIS
+      - Pathway: RNA synthesis
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0015
@@ -11686,7 +11678,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: RNA SYNTHESIS
+      - Pathway: RNA synthesis
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0016
@@ -11697,7 +11689,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: RNA SYNTHESIS
+      - Pathway: RNA synthesis
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0020
@@ -11709,7 +11701,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ''
     - notes: !!omap
-      - Pathway: MITOCHONDRIAL TRANSPORT (THERE ARE LOTS OF OPTIONS HERE)
+      - Pathway: mitochondrial transport
       - in_metatlas: 'False'
 - genes:
   - !!omap
@@ -26882,8 +26874,8 @@
       - hgnc.symbol: SLC37A4
       - sbo: SBO:0000243
       - uniprot: O43826
-- id: HumanGEM
-- name: blankName
+- id: HEP_CORE
+- name: HepatoCore - A curated core model of human liver metabolism
 - compartments: !!omap
   - c: Cytosol
   - e: Extracellular
