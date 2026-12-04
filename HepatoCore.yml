@@ -1,6 +1,12 @@
 !!omap
 - metabolites:
   - !!omap
+    - id: MAM00057c
+    - name: (2E)-octadecenoyl-CoA
+    - compartment: c
+    - charge: -4
+    - formula: C39H64N7O17P3S
+  - !!omap
     - id: MAM00157c
     - name: (R)-3-hydroxybutanoate
     - compartment: c
@@ -76,6 +82,24 @@
       - sbo: SBO:0000247
       - vmhmetabolite: mev_R
   - !!omap
+    - id: MAM00180c
+    - name: (S)-dihydroorotate
+    - compartment: c
+    - charge: -1
+    - formula: C5H5N2O4
+  - !!omap
+    - id: MAM00235c
+    - name: 1,2-diacylglycerol-LD-PC pool
+    - compartment: c
+    - charge: 0
+    - formula: C5H6O5R2
+  - !!omap
+    - id: MAM00236c
+    - name: 1,2-diacylglycerol-LD-PE pool
+    - compartment: c
+    - charge: 0
+    - formula: C5H6O5R2
+  - !!omap
     - id: MAM00240c
     - name: 1,2-diacylglycerol-LD-TAG pool
     - compartment: c
@@ -135,6 +159,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: HC02071
   - !!omap
+    - id: MAM00559c
+    - name: 1-pyrroline-5-carboxylate
+    - compartment: c
+    - charge: -1
+    - formula: C5H6NO2
+  - !!omap
     - id: MAM00561m
     - name: 2-(alpha-hydroxyethyl)thiamine-diphosphate
     - compartment: m
@@ -146,6 +176,12 @@
       - metanetx.chemical: MNXM1705
       - sbo: SBO:0000247
       - vmhmetabolite: M00561
+  - !!omap
+    - id: MAM00569c
+    - name: 2,3-bisphospho-D-glycerate
+    - compartment: c
+    - charge: -5
+    - formula: C3H3O10P2
   - !!omap
     - id: MAM00674c
     - name: 2-phospho-D-glycerate
@@ -174,6 +210,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: HC01435
   - !!omap
+    - id: MAM00793c
+    - name: 3-hydroxyoctadecanoyl-CoA
+    - compartment: c
+    - charge: -4
+    - formula: C39H66N7O18P3S
+  - !!omap
     - id: MAM00809r
     - name: 3-keto-4-methylzymosterol
     - compartment: r
@@ -192,6 +234,12 @@
         - MNXM8744
       - sbo: SBO:0000247
       - vmhmetabolite: 4mzym_int2
+  - !!omap
+    - id: MAM00890c
+    - name: 3-oxooctadecanoyl-CoA
+    - compartment: c
+    - charge: -4
+    - formula: C39H64N7O18P3S
   - !!omap
     - id: MAM00913c
     - name: 3-phospho-D-glycerate
@@ -771,6 +819,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: atp
   - !!omap
+    - id: MAM01420c
+    - name: carbamoyl-phosphate
+    - compartment: c
+    - charge: -2
+    - formula: CH2NO5P
+  - !!omap
     - id: MAM01420m
     - name: carbamoyl-phosphate
     - compartment: m
@@ -795,6 +849,48 @@
       - kegg.compound: C04419
       - metanetx.chemical: MNXM5655
       - sbo: SBO:0000247
+  - !!omap
+    - id: MAM01424c
+    - name: CDP
+    - compartment: c
+    - charge: -3
+    - formula: C9H12N3O11P2
+  - !!omap
+    - id: MAM01425c
+    - name: CDP-choline
+    - compartment: c
+    - charge: -1
+    - formula: C14H25N4O11P2
+  - !!omap
+    - id: MAM01426c
+    - name: CDP-diacylglycerol-CL pool
+    - compartment: c
+    - charge: -2
+    - formula: C14H17N3O15P2R2
+  - !!omap
+    - id: MAM01426m
+    - name: CDP-diacylglycerol-CL pool
+    - compartment: m
+    - charge: -2
+    - formula: C14H17N3O15P2R2
+  - !!omap
+    - id: MAM01427c
+    - name: CDP-diacylglycerol-LD-PI pool
+    - compartment: c
+    - charge: -2
+    - formula: C14H17N3O15P2R2
+  - !!omap
+    - id: MAM01428c
+    - name: CDP-ethanolamine
+    - compartment: c
+    - charge: -1
+    - formula: C11H19N4O11P2
+  - !!omap
+    - id: MAM01430c
+    - name: ceramide pool
+    - compartment: c
+    - charge: 0
+    - formula: C18H36NO2RCO
   - !!omap
     - id: MAM01450c
     - name: cholesterol
@@ -862,6 +958,12 @@
       - metanetx.chemical: MNXM10930
       - sbo: SBO:0000247
       - vmhmetabolite: xolest2_hs
+  - !!omap
+    - id: MAM01513c
+    - name: choline
+    - compartment: c
+    - charge: 1
+    - formula: C5H14NO
   - !!omap
     - id: MAM01580m
     - name: cis-aconitate
@@ -937,6 +1039,18 @@
       - pubchem.compound: '9750'
       - sbo: SBO:0000247
       - vmhmetabolite: citr_L
+  - !!omap
+    - id: MAM01589c
+    - name: CL pool
+    - compartment: c
+    - charge: -2
+    - formula: C13H16O17P2R4
+  - !!omap
+    - id: MAM01590c
+    - name: CMP
+    - compartment: c
+    - charge: -2
+    - formula: C9H12N3O8P
   - !!omap
     - id: MAM01596c
     - name: CO2
@@ -1046,6 +1160,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: ctp
   - !!omap
+    - id: MAM01623m
+    - name: CTP
+    - compartment: m
+    - charge: -4
+    - formula: C9H12N3O14P3
+  - !!omap
     - id: MAM01623n
     - name: CTP
     - compartment: n
@@ -1090,6 +1210,54 @@
       - sbo: SBO:0000247
       - vmhmetabolite: cys_L
   - !!omap
+    - id: MAM01637c
+    - name: dADP
+    - compartment: c
+    - charge: -3
+    - formula: C10H12N5O9P2
+  - !!omap
+    - id: MAM01639c
+    - name: dAMP
+    - compartment: c
+    - charge: -2
+    - formula: C10H12N5O6P
+  - !!omap
+    - id: MAM01642c
+    - name: dATP
+    - compartment: c
+    - charge: -4
+    - formula: C10H12N5O12P3
+  - !!omap
+    - id: MAM01643c
+    - name: dCDP
+    - compartment: c
+    - charge: -3
+    - formula: C9H12N3O10P2
+  - !!omap
+    - id: MAM01643m
+    - name: dCDP
+    - compartment: m
+    - charge: -3
+    - formula: C9H12N3O10P2
+  - !!omap
+    - id: MAM01644c
+    - name: dCMP
+    - compartment: c
+    - charge: -2
+    - formula: C9H12N3O7P
+  - !!omap
+    - id: MAM01645c
+    - name: dCTP
+    - compartment: c
+    - charge: -4
+    - formula: C9H12N3O13P3
+  - !!omap
+    - id: MAM01645m
+    - name: dCTP
+    - compartment: m
+    - charge: -4
+    - formula: C9H12N3O13P3
+  - !!omap
     - id: MAM01675c
     - name: desmosterol
     - compartment: c
@@ -1130,6 +1298,18 @@
       - sbo: SBO:0000247
       - vmhmetabolite: dsmsterol
   - !!omap
+    - id: MAM01688c
+    - name: dGTP
+    - compartment: c
+    - charge: -4
+    - formula: C10H12N5O13P3
+  - !!omap
+    - id: MAM01688m
+    - name: dGTP
+    - compartment: m
+    - charge: -4
+    - formula: C10H12N5O13P3
+  - !!omap
     - id: MAM01690c
     - name: DHAP
     - compartment: c
@@ -1143,6 +1323,12 @@
       - pubchem.compound: '668'
       - sbo: SBO:0000247
       - vmhmetabolite: dhap
+  - !!omap
+    - id: MAM01699c
+    - name: dihydroceramide pool
+    - compartment: c
+    - charge: 0
+    - formula: C18H38NO2RCO
   - !!omap
     - id: MAM01701m
     - name: dihydrolipoamide
@@ -1245,6 +1431,18 @@
       - pubchem.compound: '702'
       - sbo: SBO:0000247
       - vmhmetabolite: etoh
+  - !!omap
+    - id: MAM01797c
+    - name: ethanolamine
+    - compartment: c
+    - charge: 1
+    - formula: C2H8NO
+  - !!omap
+    - id: MAM01798c
+    - name: ethanolamine-phosphate
+    - compartment: c
+    - charge: -1
+    - formula: C2H7NO4P
   - !!omap
     - id: MAM01802m
     - name: FAD
@@ -1484,6 +1682,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: fum
   - !!omap
+    - id: MAM01927c
+    - name: gamma-glutamyl-cysteine
+    - compartment: c
+    - charge: -1
+    - formula: C8H13N2O5S
+  - !!omap
     - id: MAM01939c
     - name: D-glyceraldehyde 3-phosphate
     - compartment: c
@@ -1555,6 +1759,12 @@
       - pubchem.compound: '439452'
       - sbo: SBO:0000247
       - vmhmetabolite: 6pgl
+  - !!omap
+    - id: MAM01963c
+    - name: glucosamine-6-phosphate
+    - compartment: c
+    - charge: -1
+    - formula: C6H13NO8P
   - !!omap
     - id: MAM01965c
     - name: glucose
@@ -1829,6 +2039,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: M02006
   - !!omap
+    - id: MAM02016c
+    - name: GMP
+    - compartment: c
+    - charge: -2
+    - formula: C10H12N5O8P
+  - !!omap
     - id: MAM02026c
     - name: GSH
     - compartment: c
@@ -2098,6 +2314,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: hco3
   - !!omap
+    - id: MAM02113c
+    - name: hexadecanal
+    - compartment: c
+    - charge: 0
+    - formula: C16H32O
+  - !!omap
     - id: MAM02125c
     - name: histidine
     - compartment: c
@@ -2159,6 +2381,18 @@
       - pubchem.compound: '439218'
       - sbo: SBO:0000247
       - vmhmetabolite: hmgcoa
+  - !!omap
+    - id: MAM02171c
+    - name: inositol
+    - compartment: c
+    - charge: 0
+    - formula: C6H12O6
+  - !!omap
+    - id: MAM02171e
+    - name: inositol
+    - compartment: e
+    - charge: 0
+    - formula: C6H12O6
   - !!omap
     - id: MAM02183c
     - name: isocitrate
@@ -2376,6 +2610,18 @@
       - pubchem.compound: '6106'
       - sbo: SBO:0000247
       - vmhmetabolite: leu_L
+  - !!omap
+    - id: MAM02374c
+    - name: L-glutamate 5-semialdehyde
+    - compartment: c
+    - charge: 0
+    - formula: C5H9NO3
+  - !!omap
+    - id: MAM02374m
+    - name: L-glutamate 5-semialdehyde
+    - compartment: m
+    - charge: 0
+    - formula: C5H9NO3
   - !!omap
     - id: MAM02376c
     - name: L-glutaminyl-tRNA(gln)
@@ -2814,6 +3060,18 @@
       - sbo: SBO:0000247
       - vmhmetabolite: met_L
   - !!omap
+    - id: MAM02528c
+    - name: N-acetylglucosamine-1-phosphate
+    - compartment: c
+    - charge: -2
+    - formula: C8H14NO9P
+  - !!omap
+    - id: MAM02529c
+    - name: N-acetylglucosamine-6-phosphate
+    - compartment: c
+    - charge: -2
+    - formula: C8H14NO9P
+  - !!omap
     - id: MAM02552c
     - name: NAD+
     - compartment: c
@@ -2963,6 +3221,12 @@
       - pubchem.compound: '22833512'
       - sbo: SBO:0000247
       - vmhmetabolite: nadph
+  - !!omap
+    - id: MAM02559c
+    - name: N-carbamoyl-L-aspartate
+    - compartment: c
+    - charge: -2
+    - formula: C5H6N2O5
   - !!omap
     - id: MAM02578c
     - name: NH3
@@ -3135,6 +3399,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: ocdcea
   - !!omap
+    - id: MAM02647c
+    - name: oleoyl-CoA
+    - compartment: c
+    - charge: -4
+    - formula: C39H64N7O17P3S
+  - !!omap
     - id: MAM02658c
     - name: ornithine
     - compartment: c
@@ -3164,6 +3434,12 @@
       - pubchem.compound: '6262'
       - sbo: SBO:0000247
       - vmhmetabolite: orn
+  - !!omap
+    - id: MAM02666c
+    - name: oxidized thioredoxin
+    - compartment: c
+    - charge: 0
+    - formula: C525H814N128O160S8
   - !!omap
     - id: MAM02674c
     - name: palmitate
@@ -3229,6 +3505,18 @@
       - sbo: SBO:0000247
       - vmhmetabolite: pmtcoa
   - !!omap
+    - id: MAM02684c
+    - name: PC-LD pool
+    - compartment: c
+    - charge: 0
+    - formula: C10H18NO8PR2
+  - !!omap
+    - id: MAM02685c
+    - name: PE-LD pool
+    - compartment: c
+    - charge: 0
+    - formula: C7H12NO8PR2
+  - !!omap
     - id: MAM02696c
     - name: PEP
     - compartment: c
@@ -3258,6 +3546,18 @@
       - pubchem.compound: '1005'
       - sbo: SBO:0000247
       - vmhmetabolite: pep
+  - !!omap
+    - id: MAM02715c
+    - name: PG-CL pool
+    - compartment: c
+    - charge: -1
+    - formula: C8H12O10PR2
+  - !!omap
+    - id: MAM02717c
+    - name: PGP-CL pool
+    - compartment: c
+    - charge: -3
+    - formula: C8H11O13P2R2
   - !!omap
     - id: MAM02724c
     - name: phenylalanine
@@ -3289,6 +3589,36 @@
       - sbo: SBO:0000247
       - vmhmetabolite: phe_L
   - !!omap
+    - id: MAM02725c
+    - name: phenylpyruvate
+    - compartment: c
+    - charge: -1
+    - formula: C9H7O3
+  - !!omap
+    - id: MAM02727m
+    - name: phosphatidate-CL pool
+    - compartment: m
+    - charge: -2
+    - formula: C5H5O8PR2
+  - !!omap
+    - id: MAM02728c
+    - name: phosphatidate-LD-PC pool
+    - compartment: c
+    - charge: -2
+    - formula: C5H5O8PR2
+  - !!omap
+    - id: MAM02729c
+    - name: phosphatidate-LD-PE pool
+    - compartment: c
+    - charge: -2
+    - formula: C5H5O8PR2
+  - !!omap
+    - id: MAM02730c
+    - name: phosphatidate-LD-PI pool
+    - compartment: c
+    - charge: -2
+    - formula: C5H5O8PR2
+  - !!omap
     - id: MAM02733c
     - name: phosphatidate-LD-TAG pool
     - compartment: c
@@ -3302,6 +3632,18 @@
       - metanetx.chemical: MNXM77635
       - sbo: SBO:0000247
       - vmhmetabolite: pa_hs
+  - !!omap
+    - id: MAM02738c
+    - name: phosphocholine
+    - compartment: c
+    - charge: -1
+    - formula: C5H13NO4P
+  - !!omap
+    - id: MAM02750c
+    - name: PI pool
+    - compartment: c
+    - charge: -1
+    - formula: C11H16O13PR2
   - !!omap
     - id: MAM02751c
     - name: Pi
@@ -3359,6 +3701,12 @@
       - pubchem.compound: '644102'
       - sbo: SBO:0000247
       - vmhmetabolite: ppi
+  - !!omap
+    - id: MAM02759m
+    - name: PPi
+    - compartment: m
+    - charge: -3
+    - formula: HO7P2
   - !!omap
     - id: MAM02759n
     - name: PPi
@@ -3447,6 +3795,12 @@
       - pubchem.compound: '7339'
       - sbo: SBO:0000247
       - vmhmetabolite: prpp
+  - !!omap
+    - id: MAM02808c
+    - name: PS-LD pool
+    - compartment: c
+    - charge: -1
+    - formula: C8H11NO10PR2
   - !!omap
     - id: MAM02819c
     - name: pyruvate
@@ -3597,6 +3951,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: ser_L
   - !!omap
+    - id: MAM02908c
+    - name: SM pool
+    - compartment: c
+    - charge: 0
+    - formula: C23H48N2O5PRCO
+  - !!omap
     - id: MAM02914c
     - name: sn-glycerol-3-phosphate
     - compartment: c
@@ -3610,6 +3970,24 @@
       - pubchem.compound: '439162'
       - sbo: SBO:0000247
       - vmhmetabolite: glyc3p
+  - !!omap
+    - id: MAM02914m
+    - name: sn-glycerol-3-phosphate
+    - compartment: m
+    - charge: -2
+    - formula: C3H7O6P
+  - !!omap
+    - id: MAM02927c
+    - name: sphinganine
+    - compartment: c
+    - charge: 1
+    - formula: C18H40NO2
+  - !!omap
+    - id: MAM02928c
+    - name: sphinganine-1-phosphate
+    - compartment: c
+    - charge: -1
+    - formula: C18H39NO5P
   - !!omap
     - id: MAM02932r
     - name: squalene 2,3-oxide
@@ -3689,6 +4067,12 @@
       - sbo: SBO:0000247
       - vmhmetabolite: ocdca
   - !!omap
+    - id: MAM02941c
+    - name: stearoyl-CoA
+    - compartment: c
+    - charge: -4
+    - formula: C39H66N7O17P3S
+  - !!omap
     - id: MAM02943m
     - name: succinate
     - compartment: m
@@ -3746,6 +4130,12 @@
       - pubchem.compound: '1132'
       - sbo: SBO:0000247
       - vmhmetabolite: thmpp
+  - !!omap
+    - id: MAM02990c
+    - name: thioredoxin
+    - compartment: c
+    - charge: 0
+    - formula: C525H816N128O160S8
   - !!omap
     - id: MAM02993c
     - name: threonine
@@ -4118,6 +4508,18 @@
       - sbo: SBO:0000247
       - vmhmetabolite: udpg
   - !!omap
+    - id: MAM03109c
+    - name: UDP-glucuronate
+    - compartment: c
+    - charge: -3
+    - formula: C15H19N2O18P2
+  - !!omap
+    - id: MAM03111c
+    - name: UDP-N-acetylglucosamine
+    - compartment: c
+    - charge: -2
+    - formula: C17H25N3O17P2
+  - !!omap
     - id: MAM03121c
     - name: urea
     - compartment: c
@@ -4251,6 +4653,18 @@
       - sbo: SBO:0000247
       - vmhmetabolite: M03161
   - !!omap
+    - id: MAM03970c
+    - name: biomass
+    - compartment: c
+    - charge: 0
+    - formula: X
+  - !!omap
+    - id: MAM03971e
+    - name: biomass
+    - compartment: e
+    - charge: 0
+    - formula: X
+  - !!omap
     - id: MAM10005c
     - name: fatty acid pool
     - compartment: c
@@ -4275,6 +4689,12 @@
       - lipidmaps: LMGP10050000
       - metanetx.chemical: MNXM145527
       - sbo: SBO:0000247
+  - !!omap
+    - id: MAM10006m
+    - name: 1-acylglycerol-3P pool
+    - compartment: m
+    - charge: -2
+    - formula: C4H6O7PR
   - !!omap
     - id: MAM10007c
     - name: acyl-CoA pool
@@ -4302,12 +4722,27 @@
       - metanetx.chemical: MNXM44
       - sbo: SBO:0000247
   - !!omap
+    - id: MAM10012c
+    - name: cofactor_pool_biomass
+    - compartment: c
+    - charge: 0
+  - !!omap
     - id: MAM10013c
     - name: protein_pool_biomass
     - compartment: c
     - charge: 0
     - annotation: !!omap
       - sbo: SBO:0000247
+  - !!omap
+    - id: MAM10014c
+    - name: lipid_pool_biomass
+    - compartment: c
+    - charge: 0
+  - !!omap
+    - id: MAM10015c
+    - name: metabolite_pool_biomass
+    - compartment: c
+    - charge: 0
   - !!omap
     - id: MAMX0001c
     - name: acylcarnitine pool
@@ -4391,6 +4826,18 @@
       - sbo: SBO:0000176
       - vmhreaction: C3STDH1Pr
   - !!omap
+    - id: MAR00121
+    - name: Phosphatidate Cytidylyltransferase
+    - metabolites: !!omap
+      - MAM01427c: 1.0
+      - MAM01623c: -1.0
+      - MAM02039c: -1.0
+      - MAM02730c: -1.0
+      - MAM02759c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000101290 or ENSG00000163624
+  - !!omap
     - id: MAR00125
     - name: Citrate Transport, Mitochondrial
     - metabolites: !!omap
@@ -4412,6 +4859,32 @@
       - metanetx.reaction: MNXR96753
       - sbo: SBO:0000185
       - vmhreaction: CITtam
+  - !!omap
+    - id: MAR00129
+    - name: Cardiolipin Synthase (Homo Sapiens)
+    - metabolites: !!omap
+      - MAM01426c: -1.0
+      - MAM01589c: 1.0
+      - MAM01590c: 1.0
+      - MAM02039c: 1.0
+      - MAM02715c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000088766
+  - !!omap
+    - id: MAR00146
+    - name: Stearoyl Coenzyme A Desaturase (N-C18:0CoA -> N-C18:1CoA)
+    - metabolites: !!omap
+      - MAM02039c: -1.0
+      - MAM02040c: 2.0
+      - MAM02552c: 1.0
+      - MAM02553c: -1.0
+      - MAM02630c: -1.0
+      - MAM02647c: 1.0
+      - MAM02941c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000099194
   - !!omap
     - id: MAR00216
     - name: ''
@@ -4616,6 +5089,19 @@
         - 4.C.1.1.5
         - 4.C.1.1.8
       - vmhreaction: OCDCEAtr
+  - !!omap
+    - id: MAR00264
+    - name: Oleoyl-CoA hydrolase
+    - metabolites: !!omap
+      - MAM01597c: 1.0
+      - MAM02039c: 1.0
+      - MAM02040c: -1.0
+      - MAM02646c: 1.0
+      - MAM02647c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000184227 or ENSG00000097021 or ENSG00000136881 
+        or ENSG00000112304 or ENSG00000159445
   - !!omap
     - id: MAR00265
     - name: ''
@@ -4875,6 +5361,52 @@
         - G3PD1
         - HMR_0478
   - !!omap
+    - id: MAR00578
+    - name: ''
+    - metabolites: !!omap
+      - MAM10007c: -1.0
+      - MAM10007m: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
+    - id: MAR00579
+    - name: acyl-CoA:sn-glycerol-3-phosphate 1-O-acyltransferase
+    - metabolites: !!omap
+      - MAM01597m: 1.0
+      - MAM02914m: -1.0
+      - MAM10006m: 1.0
+      - MAM10007m: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000119927 or ENSG00000138678 or ENSG00000158669 
+        or ENSG00000186281
+  - !!omap
+    - id: MAR00580
+    - name: acyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
+    - metabolites: !!omap
+      - MAM01597m: 1.0
+      - MAM02727m: 1.0
+      - MAM10006m: -1.0
+      - MAM10007m: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000011198 or ENSG00000026652 or ENSG00000143797 
+        or ENSG00000155189 or ENSG00000160216 or ENSG00000169692 or 
+        ENSG00000172197 or ENSG00000172954 or ENSG00000204310
+  - !!omap
+    - id: MAR00581
+    - name: ''
+    - metabolites: !!omap
+      - MAM01426m: 1.0
+      - MAM01623m: -1.0
+      - MAM02039m: -1.0
+      - MAM02727m: -1.0
+      - MAM02759m: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000101290 or ENSG00000163624
+  - !!omap
     - id: MAR00588
     - name: acyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
     - metabolites: !!omap
@@ -4898,6 +5430,45 @@
       - rhea: '19709'
       - sbo: SBO:0000176
       - vmhreaction: HMR_0588
+  - !!omap
+    - id: MAR00589
+    - name: acyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
+    - metabolites: !!omap
+      - MAM01597c: 1.0
+      - MAM02728c: 1.0
+      - MAM10006c: -1.0
+      - MAM10007c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000011198 or ENSG00000026652 or ENSG00000143797 
+        or ENSG00000155189 or ENSG00000160216 or ENSG00000169692 or 
+        ENSG00000172197 or ENSG00000172954 or ENSG00000204310
+  - !!omap
+    - id: MAR00590
+    - name: acyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
+    - metabolites: !!omap
+      - MAM01597c: 1.0
+      - MAM02729c: 1.0
+      - MAM10006c: -1.0
+      - MAM10007c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000011198 or ENSG00000026652 or ENSG00000143797 
+        or ENSG00000155189 or ENSG00000160216 or ENSG00000169692 or 
+        ENSG00000172197 or ENSG00000172954 or ENSG00000204310
+  - !!omap
+    - id: MAR00592
+    - name: acyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
+    - metabolites: !!omap
+      - MAM01597c: 1.0
+      - MAM02730c: 1.0
+      - MAM10006c: -1.0
+      - MAM10007c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000011198 or ENSG00000026652 or ENSG00000143797 
+        or ENSG00000155189 or ENSG00000160216 or ENSG00000169692 or 
+        ENSG00000172197 or ENSG00000172954 or ENSG00000204310
   - !!omap
     - id: MAR00596
     - name: 1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase
@@ -4923,6 +5494,34 @@
       - rhea: '27429'
       - sbo: SBO:0000176
       - vmhreaction: PPAP
+  - !!omap
+    - id: MAR00597
+    - name: 1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase
+    - metabolites: !!omap
+      - MAM00235c: 1.0
+      - MAM02040c: -1.0
+      - MAM02728c: -1.0
+      - MAM02751c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000067113 or ENSG00000101577 or ENSG00000105520 
+        or ENSG00000117600 or ENSG00000129951 or ENSG00000132793 or 
+        ENSG00000134324 or ENSG00000141934 or ENSG00000147535 or ENSG00000162407
+        or ENSG00000203805
+  - !!omap
+    - id: MAR00598
+    - name: 1,2-diacyl-sn-glycerol 3-phosphate phosphohydrolase
+    - metabolites: !!omap
+      - MAM00236c: 1.0
+      - MAM02040c: -1.0
+      - MAM02729c: -1.0
+      - MAM02751c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000067113 or ENSG00000101577 or ENSG00000105520 
+        or ENSG00000117600 or ENSG00000129951 or ENSG00000132793 or 
+        ENSG00000134324 or ENSG00000141934 or ENSG00000147535 or ENSG00000162407
+        or ENSG00000203805
   - !!omap
     - id: MAR00604
     - name: ATP:1,2-diacylglycerol 3-phosphotransferase
@@ -4974,6 +5573,18 @@
       - sbo: SBO:0000176
       - vmhreaction: HMR_0605
   - !!omap
+    - id: MAR00610
+    - name: CDP-diacylglycerol:myo-inositol 3-phosphatidyltransferase
+    - metabolites: !!omap
+      - MAM01427c: -1.0
+      - MAM01590c: 1.0
+      - MAM02039c: 1.0
+      - MAM02171c: -1.0
+      - MAM02750c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000103502
+  - !!omap
     - id: MAR00611
     - name: Exchange of palmitate
     - metabolites: !!omap
@@ -4990,6 +5601,65 @@
       - metanetx.reaction: MNXR98650
       - sbo: SBO:0000627
       - vmhreaction: EX_hdca[e]
+  - !!omap
+    - id: MAR00614
+    - name: CDPethanolamine:1,2-diacylglycerol ethanolaminephosphotransferase
+    - metabolites: !!omap
+      - MAM00236c: -1.0
+      - MAM01428c: -1.0
+      - MAM01590c: 1.0
+      - MAM02039c: 1.0
+      - MAM02685c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000134255 or ENSG00000138018
+  - !!omap
+    - id: MAR00622
+    - name: L-1-phosphatidylethanolamine:L-serine phosphatidyltransferase
+    - metabolites: !!omap
+      - MAM01797c: 1.0
+      - MAM02685c: -1.0
+      - MAM02808c: 1.0
+      - MAM02896c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000174915
+  - !!omap
+    - id: MAR00625
+    - name: ''
+    - metabolites: !!omap
+      - MAM00235c: -1.0
+      - MAM01425c: -1.0
+      - MAM01590c: 1.0
+      - MAM02039c: 1.0
+      - MAM02684c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000111666 or ENSG00000134255
+  - !!omap
+    - id: MAR00636
+    - name: ATP:choline phosphotransferase
+    - metabolites: !!omap
+      - MAM01285c: 1.0
+      - MAM01371c: -1.0
+      - MAM01513c: -1.0
+      - MAM02039c: 1.0
+      - MAM02738c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000100288 or ENSG00000110721
+  - !!omap
+    - id: MAR00638
+    - name: CTP:choline-phosphate cytidylyltransferase
+    - metabolites: !!omap
+      - MAM01425c: 1.0
+      - MAM01623c: -1.0
+      - MAM02039c: -1.0
+      - MAM02738c: -1.0
+      - MAM02759c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000102230 or ENSG00000161217
   - !!omap
     - id: MAR00639
     - name: Exchange of stearate
@@ -5008,6 +5678,19 @@
       - sbo: SBO:0000627
       - vmhreaction: EX_ocdca[e]
   - !!omap
+    - id: MAR00648
+    - name: ATP:ethanolamine O-phosphotransferase
+    - metabolites: !!omap
+      - MAM01285c: 1.0
+      - MAM01371c: -1.0
+      - MAM01797c: -1.0
+      - MAM01798c: 1.0
+      - MAM02039c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000100288 or ENSG00000110721 or ENSG00000139163 
+        or ENSG00000143845
+  - !!omap
     - id: MAR00650
     - name: Exchange of oleate
     - metabolites: !!omap
@@ -5024,6 +5707,18 @@
       - metanetx.reaction: MNXR98808
       - sbo: SBO:0000627
       - vmhreaction: EX_ocdcea[e]
+  - !!omap
+    - id: MAR00651
+    - name: CTP:ethanolamine-phosphate cytidylyltransferase
+    - metabolites: !!omap
+      - MAM01428c: 1.0
+      - MAM01623c: -1.0
+      - MAM01798c: -1.0
+      - MAM02039c: -1.0
+      - MAM02759c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000185813
   - !!omap
     - id: MAR00665
     - name: triacylglycerol acylhydrolase
@@ -5099,6 +5794,51 @@
       - rhea: '34019'
       - sbo: SBO:0000176
       - vmhreaction: HMR_0679
+  - !!omap
+    - id: MAR00736
+    - name: ceramide:phosphatidylcholine cholinephosphotransferase
+    - metabolites: !!omap
+      - MAM00235c: 1.0
+      - MAM01430c: -1.0
+      - MAM02684c: -1.0
+      - MAM02908c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000164023 or ENSG00000198964
+  - !!omap
+    - id: MAR00746
+    - name: 3-sn-phosphatidate phosphohydrolase
+    - metabolites: !!omap
+      - MAM02040c: -1.0
+      - MAM02751c: 1.0
+      - MAM02927c: 1.0
+      - MAM02928c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000067113 or ENSG00000101577 or ENSG00000132793 
+        or ENSG00000134324 or ENSG00000141934 or ENSG00000162407
+  - !!omap
+    - id: MAR00748
+    - name: Sphinganine-1-phosphate pamlmitaldehyde-lyase
+    - metabolites: !!omap
+      - MAM01798c: -1.0
+      - MAM02113c: -1.0
+      - MAM02928c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000166224
+  - !!omap
+    - id: MAR00753
+    - name: N-acylsphingosine amidohydrolase
+    - metabolites: !!omap
+      - MAM01699c: -1.0
+      - MAM02040c: -1.0
+      - MAM02927c: 1.0
+      - MAM10005c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000078124 or ENSG00000104763 or ENSG00000167769 
+        or ENSG00000177076 or ENSG00000188611
   - !!omap
     - id: MAR00756
     - name: Beta Oxidation of Long Chain Fatty Acid
@@ -5472,6 +6212,15 @@
       - sbo: SBO:0000176
       - vmhreaction: GRTT
   - !!omap
+    - id: MAR01461
+    - name: H Transporter, Endoplasmic Reticulum
+    - metabolites: !!omap
+      - MAM02039c: -1.0
+      - MAM02039r: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
     - id: MAR01471
     - name: B-Ketoacyl Synthetase (Palmitate, N-C16:0)
     - metabolites: !!omap
@@ -5661,6 +6410,29 @@
       - sbo: SBO:0000176
       - vmhreaction: HMGLm
   - !!omap
+    - id: MAR01612
+    - name: Phosphatidylglycerol Phosphate Phosphatase (Homo Sapiens)
+    - metabolites: !!omap
+      - MAM02040c: -1.0
+      - MAM02715c: 1.0
+      - MAM02717c: -1.0
+      - MAM02751c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000110536
+  - !!omap
+    - id: MAR01615
+    - name: 'Phosphatidyl-CMP: Glycerophosphate Phosphatidyltransferase'
+    - metabolites: !!omap
+      - MAM01426c: -1.0
+      - MAM01590c: 1.0
+      - MAM02039c: 1.0
+      - MAM02717c: 1.0
+      - MAM02914c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000087157
+  - !!omap
     - id: MAR01621
     - name: Phosphate Transport, Endoplasmic Reticulum
     - metabolites: !!omap
@@ -5754,6 +6526,56 @@
         - '22232'
       - sbo: SBO:0000176
       - vmhreaction: r0575
+  - !!omap
+    - id: MAR02190
+    - name: ''
+    - metabolites: !!omap
+      - MAM00890c: 1.0
+      - MAM01596c: 1.0
+      - MAM01597c: 1.0
+      - MAM02039c: -1.0
+      - MAM02444c: -1.0
+      - MAM02678c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000012660 or ENSG00000066322 or ENSG00000118402 
+        or ENSG00000119915 or ENSG00000164181 or ENSG00000170522 or 
+        ENSG00000197977
+  - !!omap
+    - id: MAR02191
+    - name: 3-hydroxyoctadecanoyl-CoA:NADP+ oxidoreductase
+    - metabolites: !!omap
+      - MAM00793c: 1.0
+      - MAM00890c: -1.0
+      - MAM02039c: -1.0
+      - MAM02554c: 1.0
+      - MAM02555c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000149084
+  - !!omap
+    - id: MAR02193
+    - name: ''
+    - metabolites: !!omap
+      - MAM00057c: 1.0
+      - MAM00793c: -1.0
+      - MAM02040c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000074696 or ENSG00000146066 or ENSG00000165996 
+        or ENSG00000188921 or ENSG00000206527
+  - !!omap
+    - id: MAR02194
+    - name: octadecanoyl-CoA:NADP+ trans-2-oxidoreductase
+    - metabolites: !!omap
+      - MAM00057c: -1.0
+      - MAM02039c: -1.0
+      - MAM02554c: 1.0
+      - MAM02555c: -1.0
+      - MAM02941c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000099797 or ENSG00000205678
   - !!omap
     - id: MAR02200
     - name: Lanosterol, NADPH:Oxygen Oxidoreductase (14-Methyl Cleaving)
@@ -6023,6 +6845,19 @@
       - sbo: SBO:0000176
       - vmhreaction: GLUDym
   - !!omap
+    - id: MAR03806
+    - name: L-glutamate gamma-semialdehyde:NAD+ oxidoreductase
+    - metabolites: !!omap
+      - MAM01974m: -1.0
+      - MAM02039m: -2.0
+      - MAM02040m: 1.0
+      - MAM02374m: 1.0
+      - MAM02552m: 1.0
+      - MAM02553m: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000159423
+  - !!omap
     - id: MAR03809
     - name: Carbamoyl-phosphate:L-ornithine carbamoyltransferase
     - metabolites: !!omap
@@ -6126,6 +6961,26 @@
       - sbo: SBO:0000176
       - vmhreaction: ARGN
   - !!omap
+    - id: MAR03818
+    - name: ''
+    - metabolites: !!omap
+      - MAM02374c: -1.0
+      - MAM02374m: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
+    - id: MAR03819
+    - name: ''
+    - metabolites: !!omap
+      - MAM00559c: -1.0
+      - MAM02039c: -1.0
+      - MAM02040c: -1.0
+      - MAM02374c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000159423
+  - !!omap
     - id: MAR03825
     - name: ''
     - metabolites: !!omap
@@ -6197,6 +7052,18 @@
       - rhea: '21824'
       - sbo: SBO:0000176
       - vmhreaction: ASPTA
+  - !!omap
+    - id: MAR03835
+    - name: L-Proline:NAD+ 5-oxidoreductase
+    - metabolites: !!omap
+      - MAM00559c: -1.0
+      - MAM02039c: -2.0
+      - MAM02552c: 1.0
+      - MAM02553c: -1.0
+      - MAM02770c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000104524 or ENSG00000143811
   - !!omap
     - id: MAR03839
     - name: 3-Phospho-D-glycerate:NAD+ 2-oxidoreductase
@@ -6499,6 +7366,18 @@
       - metanetx.reaction: MNXR95726
       - sbo: SBO:0000176
       - vmhreaction: ALCD2yf
+  - !!omap
+    - id: MAR03931
+    - name: NADPH:oxidized-thioredoxin oxidoreductase
+    - metabolites: !!omap
+      - MAM02039c: -1.0
+      - MAM02554c: 1.0
+      - MAM02555c: -1.0
+      - MAM02666c: -1.0
+      - MAM02990c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000197763 or ENSG00000198431
   - !!omap
     - id: MAR03944
     - name: UTP:alpha-D-glucose-1-phosphate uridylyltransferase
@@ -6828,6 +7707,35 @@
       - sbo: SBO:0000176
       - vmhreaction: NDPK1m
   - !!omap
+    - id: MAR04034
+    - name: HCO3-:L-glutamine amido-ligase (ADP-forming, 
+        carbamate-phosphorylating)
+    - metabolites: !!omap
+      - MAM01285c: 2.0
+      - MAM01371c: -2.0
+      - MAM01420c: 1.0
+      - MAM01974c: 1.0
+      - MAM01975c: -1.0
+      - MAM02039c: 2.0
+      - MAM02040c: -1.0
+      - MAM02046c: -1.0
+      - MAM02751c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000084774
+  - !!omap
+    - id: MAR04050
+    - name: carbamoyl-phosphate:L-aspartate carbamoyltransferase
+    - metabolites: !!omap
+      - MAM01370c: 1.0
+      - MAM01420c: 1.0
+      - MAM02039c: -1.0
+      - MAM02559c: -1.0
+      - MAM02751c: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000084774
+  - !!omap
     - id: MAR04052
     - name: ATP:D-ribose-5-phosphate diphosphotransferase
     - metabolites: !!omap
@@ -7083,6 +7991,19 @@
       - sbo: SBO:0000176
       - vmhreaction: GTHO
   - !!omap
+    - id: MAR04122
+    - name: UDP-glucose:NAD+ 6-oxidoreductase
+    - metabolites: !!omap
+      - MAM02039c: 3.0
+      - MAM02040c: -1.0
+      - MAM02552c: -2.0
+      - MAM02553c: 2.0
+      - MAM03108c: -1.0
+      - MAM03109c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000109814
+  - !!omap
     - id: MAR04139
     - name: (S)-malate:NAD+ oxidoreductase
     - metabolites: !!omap
@@ -7285,6 +8206,30 @@
       - sbo: SBO:0000176
       - vmhreaction: SUCOASm
   - !!omap
+    - id: MAR04158
+    - name: ''
+    - metabolites: !!omap
+      - MAM02039c: -1.0
+      - MAM02528c: -1.0
+      - MAM02759c: 1.0
+      - MAM03111c: 1.0
+      - MAM03130c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000117143 or ENSG00000197355
+  - !!omap
+    - id: MAR04193
+    - name: CTP:pyruvate 2-O-phosphotransferase
+    - metabolites: !!omap
+      - MAM01424c: -1.0
+      - MAM01623c: 1.0
+      - MAM02039c: -1.0
+      - MAM02696c: -1.0
+      - MAM02819c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000067225 or ENSG00000143627
+  - !!omap
     - id: MAR04209
     - name: ''
     - metabolites: !!omap
@@ -7365,6 +8310,17 @@
       - sbo: SBO:0000176
       - vmhreaction: PFK26
   - !!omap
+    - id: MAR04300
+    - name: L-glutamine:D-fructose-6-phosphate isomerase (deaminating)
+    - metabolites: !!omap
+      - MAM01845c: -1.0
+      - MAM01963c: 1.0
+      - MAM01974c: 1.0
+      - MAM01975c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000131459 or ENSG00000198380
+  - !!omap
     - id: MAR04310
     - name: ATP:D-fructose 1-phosphotransferase
     - metabolites: !!omap
@@ -7409,6 +8365,34 @@
       - metanetx.reaction: MNXR99663
       - sbo: SBO:0000185
       - vmhreaction: FRUt1r
+  - !!omap
+    - id: MAR04324
+    - name: L-glutamate:L-cysteine gamma-ligase (ADP-forming)
+    - metabolites: !!omap
+      - MAM01285c: 1.0
+      - MAM01371c: -1.0
+      - MAM01628c: -1.0
+      - MAM01927c: 1.0
+      - MAM01974c: -1.0
+      - MAM02039c: 1.0
+      - MAM02751c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000001084 and ENSG00000023909
+  - !!omap
+    - id: MAR04326
+    - name: gamma-L-glutamyl-L-cysteine:glycine ligase (ADP-forming)
+    - metabolites: !!omap
+      - MAM01285c: 1.0
+      - MAM01371c: -1.0
+      - MAM01927c: -1.0
+      - MAM01986c: -1.0
+      - MAM02026c: 1.0
+      - MAM02039c: 1.0
+      - MAM02751c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000100983
   - !!omap
     - id: MAR04352
     - name: D-ribose-5-phosphate aldose-ketose-isomerase
@@ -7554,6 +8538,17 @@
       - rhea: '14801'
       - sbo: SBO:0000176
       - vmhreaction: PGK
+  - !!omap
+    - id: MAR04371
+    - name: 3-phospho-D-glycerate 1,2-phosphomutase
+    - metabolites: !!omap
+      - MAM00247c: -1.0
+      - MAM00569c: 1.0
+      - MAM02039c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000164708 or ENSG00000171314 or ENSG00000172331 
+        or ENSG00000226784
   - !!omap
     - id: MAR04373
     - name: D-glyceraldehyde-3-phosphate:NAD+ oxidoreductase (phosphorylating)
@@ -7944,6 +8939,34 @@
       - sbo: SBO:0000176
       - vmhreaction: RPE
   - !!omap
+    - id: MAR04480
+    - name: ATP:dAMP phosphotransferase
+    - metabolites: !!omap
+      - MAM01285c: -1.0
+      - MAM01371c: 1.0
+      - MAM01637c: -1.0
+      - MAM01639c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000004455 or ENSG00000072778 or ENSG00000085231 
+        or ENSG00000087008 or ENSG00000106992 or ENSG00000117054 or 
+        ENSG00000140057 or ENSG00000147853 or ENSG00000151498 or ENSG00000154027
+        or ENSG00000155085 or ENSG00000162433 or ENSG00000165695 or 
+        ENSG00000177646
+  - !!omap
+    - id: MAR04487
+    - name: dATP:D-glucose 6-phosphotransferase
+    - metabolites: !!omap
+      - MAM01637c: 1.0
+      - MAM01642c: -1.0
+      - MAM01965c: -1.0
+      - MAM01968c: 1.0
+      - MAM02039c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000156510 or ENSG00000156515 or ENSG00000159399 
+        or ENSG00000160883
+  - !!omap
     - id: MAR04501
     - name: sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate 
         glycolaldehyde transferase
@@ -8050,6 +9073,46 @@
       - sbo: SBO:0000176
       - vmhreaction: r0426
   - !!omap
+    - id: MAR04608
+    - name: (S)-dihydroorotate amidohydrolase
+    - metabolites: !!omap
+      - MAM00180c: -1.0
+      - MAM02039c: 1.0
+      - MAM02040c: -1.0
+      - MAM02559c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000084774
+  - !!omap
+    - id: MAR04611
+    - name: 2'-deoxyadenosine 5'-triphosphate:oxydized-thioredoxin 
+        2'-oxidoreductase
+    - metabolites: !!omap
+      - MAM01371c: -1.0
+      - MAM01642c: 1.0
+      - MAM02040c: 1.0
+      - MAM02666c: 1.0
+      - MAM02990c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: (ENSG00000048392 and ENSG00000100348 and 
+        ENSG00000167325 and ENSG00000171848) or (ENSG00000048392 and 
+        ENSG00000136810 and ENSG00000167325 and ENSG00000171848)
+  - !!omap
+    - id: MAR04619
+    - name: 2'-deoxycytidine diphosphate:oxidized-thioredoxin 2'-oxidoreductase
+    - metabolites: !!omap
+      - MAM01424c: -1.0
+      - MAM01643c: 1.0
+      - MAM02040c: 1.0
+      - MAM02666c: 1.0
+      - MAM02990c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: (ENSG00000048392 and ENSG00000100348 and 
+        ENSG00000167325 and ENSG00000171848) or (ENSG00000048392 and 
+        ENSG00000136810 and ENSG00000167325 and ENSG00000171848)
+  - !!omap
     - id: MAR04625
     - name: 6-Phospho-D-glucono-1,5-lactone lactonohydrolase
     - metabolites: !!omap
@@ -8073,6 +9136,27 @@
       - rhea: '12556'
       - sbo: SBO:0000176
       - vmhreaction: PGL
+  - !!omap
+    - id: MAR04628
+    - name: acetyl-CoA:D-glucosamine-6-phosphate N-acetyltransferase
+    - metabolites: !!omap
+      - MAM01261c: -1.0
+      - MAM01597c: 1.0
+      - MAM01963c: -1.0
+      - MAM02039c: 1.0
+      - MAM02529c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000100522
+  - !!omap
+    - id: MAR04631
+    - name: ''
+    - metabolites: !!omap
+      - MAM02528c: 1.0
+      - MAM02529c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000013375
   - !!omap
     - id: MAR04652
     - name: succinate:quinone oxidoreductase
@@ -8207,6 +9291,15 @@
       - sbo: SBO:0000185
       - tcdb: 2.A.1.4.5
       - vmhreaction: G6Pter
+  - !!omap
+    - id: MAR04861
+    - name: ''
+    - metabolites: !!omap
+      - MAM02171c: -1.0
+      - MAM02171e: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000151229
   - !!omap
     - id: MAR04865
     - name: ''
@@ -8388,6 +9481,15 @@
       - metanetx.reaction: MNXR102090
       - sbo: SBO:0000185
       - vmhreaction: O2tm
+  - !!omap
+    - id: MAR04914
+    - name: ''
+    - metabolites: !!omap
+      - MAM01597c: -1.0
+      - MAM01597m: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000122912 or ENSG00000181035
   - !!omap
     - id: MAR04917
     - name: ''
@@ -9875,6 +10977,17 @@
       - sbo: SBO:0000185
       - vmhreaction: ATPtm
   - !!omap
+    - id: MAR06339
+    - name: ''
+    - metabolites: !!omap
+      - MAM01371c: 1.0
+      - MAM01371m: -1.0
+      - MAM01688c: -1.0
+      - MAM01688m: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000125454
+  - !!omap
     - id: MAR06372
     - name: ''
     - metabolites: !!omap
@@ -10046,6 +11159,17 @@
       - sbo: SBO:0000176
       - vmhreaction: r0556
   - !!omap
+    - id: MAR06725
+    - name: L-Phenylalanine:2-oxoglutarate aminotransferase
+    - metabolites: !!omap
+      - MAM01306c: -1.0
+      - MAM01974c: 1.0
+      - MAM02724c: -1.0
+      - MAM02725c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000120053 or ENSG00000125166 or ENSG00000198650
+  - !!omap
     - id: MAR06911
     - name: ''
     - metabolites: !!omap
@@ -10068,6 +11192,18 @@
       - ec-code: 1.5.5.1
       - sbo: SBO:0000176
       - vmhreaction: FADH2ETC
+  - !!omap
+    - id: MAR06912
+    - name: diphosphate phosphohydrolase
+    - metabolites: !!omap
+      - MAM02039m: 1.0
+      - MAM02040m: -1.0
+      - MAM02751m: 2.0
+      - MAM02759m: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000107902 or ENSG00000138777 or ENSG00000143363 
+        or ENSG00000180817
   - !!omap
     - id: MAR06914
     - name: ferrocytochrome-c:oxygen oxidoreductase
@@ -10396,6 +11532,42 @@
       - sbo: SBO:0000185
       - vmhreaction: UTPtn
   - !!omap
+    - id: MAR07826
+    - name: ''
+    - metabolites: !!omap
+      - MAM01371c: 1.0
+      - MAM01371m: -1.0
+      - MAM01643c: -1.0
+      - MAM01643m: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000125454
+  - !!omap
+    - id: MAR07890
+    - name: ATP:dCDP phosphotransferase
+    - metabolites: !!omap
+      - MAM01285m: -1.0
+      - MAM01371m: 1.0
+      - MAM01643m: 1.0
+      - MAM01645m: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000103024 or ENSG00000103202 or ENSG00000143156 
+        or ENSG00000155085 or ENSG00000172113 or ENSG00000239672 or 
+        ENSG00000243678
+  - !!omap
+    - id: MAR08219
+    - name: ''
+    - metabolites: !!omap
+      - MAM01430c: 1.0
+      - MAM01699c: -1.0
+      - MAM02039c: 1.0
+      - MAM02554c: -1.0
+      - MAM02555c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000143753 or ENSG00000168350
+  - !!omap
     - id: MAR08410
     - name: superoxide:superoxide oxidoreductase
     - metabolites: !!omap
@@ -10418,6 +11590,27 @@
       - rhea: '20696'
       - sbo: SBO:0000176
       - vmhreaction: SPODMm
+  - !!omap
+    - id: MAR08456
+    - name: ''
+    - metabolites: !!omap
+      - MAM01643c: -1.0
+      - MAM01644c: 1.0
+      - MAM03106c: -1.0
+      - MAM03130c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000162368
+  - !!omap
+    - id: MAR08465
+    - name: ''
+    - metabolites: !!omap
+      - MAM01424c: -2.0
+      - MAM01590c: 1.0
+      - MAM01623c: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000162368
   - !!omap
     - id: MAR08654
     - name: ''
@@ -10491,6 +11684,15 @@
         - '15985'
       - sbo: SBO:0000176
       - vmhreaction: FDH
+  - !!omap
+    - id: MAR08891
+    - name: ''
+    - metabolites: !!omap
+      - MAM02914c: -1.0
+      - MAM02914m: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
   - !!omap
     - id: MAR08970
     - name: Transport of Farnesyl Diphosphate into the Endoplasmic Reticulum
@@ -11088,6 +12290,14 @@
       - sbo: SBO:0000627
       - vmhreaction: EX_chsterol[e]
   - !!omap
+    - id: MAR09361
+    - name: Exchange of inositol
+    - metabolites: !!omap
+      - MAM02171e: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
     - id: MAR09438
     - name: Exchange of urea
     - metabolites: !!omap
@@ -11202,6 +12412,32 @@
       - sbo: SBO:0000185
       - vmhreaction: H2OGLYAQPt
   - !!omap
+    - id: MAR10023
+    - name: ''
+    - metabolites: !!omap
+      - MAM03970c: -1.0
+      - MAM03971e: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
+    - id: MAR10024
+    - name: Exchange of biomass
+    - metabolites: !!omap
+      - MAM03971e: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
+    - id: MAR10049
+    - name: CDP-diacylglycerol-CL pool transport(Cytosol to Mitochondria)
+    - metabolites: !!omap
+      - MAM01426c: -1.0
+      - MAM01426m: 1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
     - id: MAR10062
     - name: Protein pool for biomass reaction
     - metabolites: !!omap
@@ -11255,6 +12491,89 @@
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000176
+  - !!omap
+    - id: MAR10063
+    - name: Lipid pool for biomass reaction
+    - metabolites: !!omap
+      - MAM01450c: -0.1155
+      - MAM01451c: -0.0115
+      - MAM01589c: -0.0205
+      - MAM02684c: -0.5029
+      - MAM02685c: -0.1905
+      - MAM02715c: -0.0096
+      - MAM02750c: -0.0692
+      - MAM02808c: -0.019
+      - MAM02908c: -0.0613
+      - MAM10014c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
+    - id: MAR10064
+    - name: Small metabolite pool for biomass reaction
+    - metabolites: !!omap
+      - MAM00180c: -0.0043
+      - MAM00569c: -0.0014
+      - MAM00913c: -0.0022
+      - MAM00916c: -0.0025
+      - MAM01261c: -0.0002
+      - MAM01285c: -0.0033
+      - MAM01306c: -0.0046
+      - MAM01307c: -0.0404
+      - MAM01334c: -0.0002
+      - MAM01365c: -0.0015
+      - MAM01369c: -0.0012
+      - MAM01370c: -0.0865
+      - MAM01371c: -0.0271
+      - MAM01587c: -0.0034
+      - MAM01597c: -0.0234
+      - MAM01623c: -0.0052
+      - MAM01628c: -0.0005
+      - MAM01639c: -0.0001
+      - MAM01644c: -0.0002
+      - MAM01690c: -0.0094
+      - MAM01841c: -0.0088
+      - MAM01845c: -0.0006
+      - MAM01862c: -0.0028
+      - MAM01939c: -0.0008
+      - MAM01948c: -0.0002
+      - MAM01968c: -0.0039
+      - MAM01974c: -0.3694
+      - MAM01975c: -0.0998
+      - MAM01986c: -0.0215
+      - MAM02026c: -0.0179
+      - MAM02027c: -0.0001
+      - MAM02034c: -0.0039
+      - MAM02125c: -0.0024
+      - MAM02183c: -0.0002
+      - MAM02184c: -0.0102
+      - MAM02360c: -0.0102
+      - MAM02426c: -0.0029
+      - MAM02439c: -0.0081
+      - MAM02471c: -0.0037
+      - MAM02552c: -0.0029
+      - MAM02553c: -0.0004
+      - MAM02554c: -0.0002
+      - MAM02555c: -0.0004
+      - MAM02724c: -0.0049
+      - MAM02725c: -0.0102
+      - MAM02770c: -0.0071
+      - MAM02819c: -0.034
+      - MAM02845c: -0.0002
+      - MAM02896c: -0.0282
+      - MAM02993c: -0.0388
+      - MAM03089c: -0.001
+      - MAM03101c: -0.0054
+      - MAM03106c: -0.0008
+      - MAM03108c: -0.0088
+      - MAM03109c: -0.0006
+      - MAM03111c: -0.052
+      - MAM03130c: -0.0102
+      - MAM03135c: -0.0088
+      - MAM10015c: 1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
   - !!omap
     - id: MAR11305
     - name: Fas180
@@ -11372,6 +12691,25 @@
       - sbo: SBO:0000185
       - vmhreaction: CYOOm3i
   - !!omap
+    - id: MAR13082
+    - name: Generic human cell biomass reaction
+    - metabolites: !!omap
+      - MAM01285c: 45.0
+      - MAM01371c: -45.0
+      - MAM01721n: -0.0267
+      - MAM02039c: 45.0
+      - MAM02040c: -45.0
+      - MAM02751c: 45.0
+      - MAM02847c: -0.1124
+      - MAM03161c: -0.4062
+      - MAM03970c: 1.0
+      - MAM10013c: -5.3375
+      - MAM10014c: -0.2212
+      - MAM10015c: -0.4835
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ''
+  - !!omap
     - id: MAR13086
     - name: ''
     - metabolites: !!omap
@@ -11398,6 +12736,20 @@
     - annotation: !!omap
       - sbo: SBO:0000185
   - !!omap
+    - id: MAR20016
+    - name: MAR20016
+    - metabolites: !!omap
+      - MAM02039c: -2.0
+      - MAM02040c: 1.0
+      - MAM02113c: 1.0
+      - MAM02552c: 1.0
+      - MAM02553c: -1.0
+      - MAM02674c: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000132746 or ENSG00000132746 or ENSG00000006534 
+        or ENSG00000072210
+  - !!omap
     - id: MAR20069
     - name: MAR20069
     - metabolites: !!omap
@@ -11416,6 +12768,28 @@
       - in_metatlas: 'True'
     - annotation: !!omap
       - sbo: SBO:0000176
+  - !!omap
+    - id: MAR20134
+    - name: MAR20134
+    - metabolites: !!omap
+      - MAM01623c: -1.0
+      - MAM01623m: 1.0
+      - MAM01645c: 1.0
+      - MAM01645m: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000114120
+  - !!omap
+    - id: MAR20140
+    - name: MAR20140
+    - metabolites: !!omap
+      - MAM01623c: -1.0
+      - MAM01623m: 1.0
+      - MAM01688c: 1.0
+      - MAM01688m: -1.0
+    - lower_bound: -1000.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000114120
   - !!omap
     - id: MARX0002
     - name: ''
@@ -11709,6 +13083,9 @@
       - in_metatlas: 'False'
 - genes:
   - !!omap
+    - id: ENSG00000001084
+    - name: G_ENSG00000001084
+  - !!omap
     - id: ENSG00000001630
     - name: G_ENSG00000001630
     - annotation: !!omap
@@ -11990,6 +13367,12 @@
       - sbo: SBO:0000243
       - uniprot: Q8WTS1
   - !!omap
+    - id: ENSG00000012660
+    - name: G_ENSG00000012660
+  - !!omap
+    - id: ENSG00000013375
+    - name: G_ENSG00000013375
+  - !!omap
     - id: ENSG00000013392
     - name: G_ENSG00000013392
     - annotation: !!omap
@@ -12152,6 +13535,9 @@
       - sbo: SBO:0000243
       - uniprot: P28331
   - !!omap
+    - id: ENSG00000023909
+    - name: G_ENSG00000023909
+  - !!omap
     - id: ENSG00000026652
     - name: G_ENSG00000026652
     - annotation: !!omap
@@ -12281,6 +13667,9 @@
       - ncbigene: '7175'
       - sbo: SBO:0000243
       - uniprot: P12270
+  - !!omap
+    - id: ENSG00000048392
+    - name: G_ENSG00000048392
   - !!omap
     - id: ENSG00000058600
     - name: G_ENSG00000058600
@@ -12640,6 +14029,9 @@
       - sbo: SBO:0000243
       - uniprot: P48163
   - !!omap
+    - id: ENSG00000066322
+    - name: G_ENSG00000066322
+  - !!omap
     - id: ENSG00000066379
     - name: G_ENSG00000066379
     - annotation: !!omap
@@ -12897,6 +14289,12 @@
       - sbo: SBO:0000243
       - uniprot: Q8WUM0
   - !!omap
+    - id: ENSG00000072210
+    - name: G_ENSG00000072210
+  - !!omap
+    - id: ENSG00000072778
+    - name: G_ENSG00000072778
+  - !!omap
     - id: ENSG00000073578
     - name: G_ENSG00000073578
     - annotation: !!omap
@@ -12969,6 +14367,9 @@
       - ncbigene: '11343'
       - sbo: SBO:0000243
       - uniprot: Q99685
+  - !!omap
+    - id: ENSG00000074696
+    - name: G_ENSG00000074696
   - !!omap
     - id: ENSG00000074800
     - name: G_ENSG00000074800
@@ -13140,6 +14541,9 @@
       - ncbigene: '8527'
       - sbo: SBO:0000243
       - uniprot: Q16760
+  - !!omap
+    - id: ENSG00000078124
+    - name: G_ENSG00000078124
   - !!omap
     - id: ENSG00000078237
     - name: G_ENSG00000078237
@@ -13348,6 +14752,9 @@
       - sbo: SBO:0000243
       - uniprot: Q5VYS8
   - !!omap
+    - id: ENSG00000084774
+    - name: G_ENSG00000084774
+  - !!omap
     - id: ENSG00000085231
     - name: G_ENSG00000085231
     - annotation: !!omap
@@ -13439,6 +14846,15 @@
       - ncbigene: '363'
       - sbo: SBO:0000243
       - uniprot: Q13520
+  - !!omap
+    - id: ENSG00000087008
+    - name: G_ENSG00000087008
+  - !!omap
+    - id: ENSG00000087157
+    - name: G_ENSG00000087157
+  - !!omap
+    - id: ENSG00000088766
+    - name: G_ENSG00000088766
   - !!omap
     - id: ENSG00000090060
     - name: G_ENSG00000090060
@@ -13948,6 +15364,9 @@
       - sbo: SBO:0000243
       - uniprot: O00154
   - !!omap
+    - id: ENSG00000099194
+    - name: G_ENSG00000099194
+  - !!omap
     - id: ENSG00000099624
     - name: G_ENSG00000099624
     - annotation: !!omap
@@ -13984,6 +15403,9 @@
       - ncbigene: '4713'
       - sbo: SBO:0000243
       - uniprot: P17568
+  - !!omap
+    - id: ENSG00000099797
+    - name: G_ENSG00000099797
   - !!omap
     - id: ENSG00000099817
     - name: G_ENSG00000099817
@@ -14157,6 +15579,9 @@
       - sbo: SBO:0000243
       - uniprot: P13866
   - !!omap
+    - id: ENSG00000100288
+    - name: G_ENSG00000100288
+  - !!omap
     - id: ENSG00000100344
     - name: G_ENSG00000100344
     - annotation: !!omap
@@ -14174,6 +15599,9 @@
       - ncbigene: '80339'
       - sbo: SBO:0000243
       - uniprot: Q9NST1
+  - !!omap
+    - id: ENSG00000100348
+    - name: G_ENSG00000100348
   - !!omap
     - id: ENSG00000100412
     - name: G_ENSG00000100412
@@ -14262,6 +15690,9 @@
       - sbo: SBO:0000243
       - uniprot: Q9Y535
   - !!omap
+    - id: ENSG00000100522
+    - name: G_ENSG00000100522
+  - !!omap
     - id: ENSG00000100889
     - name: G_ENSG00000100889
     - annotation: !!omap
@@ -14299,6 +15730,9 @@
       - ncbigene: '5106'
       - sbo: SBO:0000243
       - uniprot: Q16822
+  - !!omap
+    - id: ENSG00000100983
+    - name: G_ENSG00000100983
   - !!omap
     - id: ENSG00000100997
     - name: G_ENSG00000100997
@@ -14382,6 +15816,9 @@
       - ncbigene: '8480'
       - sbo: SBO:0000243
       - uniprot: P78406
+  - !!omap
+    - id: ENSG00000101290
+    - name: G_ENSG00000101290
   - !!omap
     - id: ENSG00000101365
     - name: G_ENSG00000101365
@@ -14520,6 +15957,9 @@
       - ncbigene: '5230'
       - sbo: SBO:0000243
       - uniprot: P00558
+  - !!omap
+    - id: ENSG00000102230
+    - name: G_ENSG00000102230
   - !!omap
     - id: ENSG00000102743
     - name: G_ENSG00000102743
@@ -14763,6 +16203,9 @@
       - sbo: SBO:0000243
       - uniprot: O94778
   - !!omap
+    - id: ENSG00000103502
+    - name: G_ENSG00000103502
+  - !!omap
     - id: ENSG00000103569
     - name: G_ENSG00000103569
     - annotation: !!omap
@@ -14830,6 +16273,9 @@
       - sbo: SBO:0000243
       - uniprot: P00918
   - !!omap
+    - id: ENSG00000104524
+    - name: G_ENSG00000104524
+  - !!omap
     - id: ENSG00000104549
     - name: G_ENSG00000104549
     - annotation: !!omap
@@ -14873,6 +16319,9 @@
       - ncbigene: '2936'
       - sbo: SBO:0000243
       - uniprot: P00390
+  - !!omap
+    - id: ENSG00000104763
+    - name: G_ENSG00000104763
   - !!omap
     - id: ENSG00000104812
     - name: G_ENSG00000104812
@@ -15456,6 +16905,9 @@
       - sbo: SBO:0000243
       - uniprot: Q9NRM0
   - !!omap
+    - id: ENSG00000109814
+    - name: G_ENSG00000109814
+  - !!omap
     - id: ENSG00000109929
     - name: G_ENSG00000109929
     - annotation: !!omap
@@ -15529,6 +16981,9 @@
       - ncbigene: '8050'
       - sbo: SBO:0000243
       - uniprot: O00330
+  - !!omap
+    - id: ENSG00000110536
+    - name: G_ENSG00000110536
   - !!omap
     - id: ENSG00000110619
     - name: G_ENSG00000110619
@@ -15641,6 +17096,9 @@
       - ncbigene: '4728'
       - sbo: SBO:0000243
       - uniprot: O00217
+  - !!omap
+    - id: ENSG00000110721
+    - name: G_ENSG00000110721
   - !!omap
     - id: ENSG00000110921
     - name: G_ENSG00000110921
@@ -15793,6 +17251,9 @@
       - ncbigene: '2597'
       - sbo: SBO:0000243
       - uniprot: P04406
+  - !!omap
+    - id: ENSG00000111666
+    - name: G_ENSG00000111666
   - !!omap
     - id: ENSG00000111669
     - name: G_ENSG00000111669
@@ -16272,6 +17733,9 @@
       - sbo: SBO:0000243
       - uniprot: P54136
   - !!omap
+    - id: ENSG00000114120
+    - name: G_ENSG00000114120
+  - !!omap
     - id: ENSG00000114268
     - name: G_ENSG00000114268
     - annotation: !!omap
@@ -16702,6 +18166,9 @@
       - sbo: SBO:0000243
       - uniprot: P21912
   - !!omap
+    - id: ENSG00000117143
+    - name: G_ENSG00000117143
+  - !!omap
     - id: ENSG00000117305
     - name: G_ENSG00000117305
     - annotation: !!omap
@@ -16836,6 +18303,9 @@
       - ncbigene: '9890'
       - sbo: SBO:0000243
       - uniprot: Q7Z2D5
+  - !!omap
+    - id: ENSG00000118402
+    - name: G_ENSG00000118402
   - !!omap
     - id: ENSG00000118520
     - name: G_ENSG00000118520
@@ -17010,6 +18480,12 @@
       - sbo: SBO:0000243
       - uniprot: P36957
   - !!omap
+    - id: ENSG00000119915
+    - name: G_ENSG00000119915
+  - !!omap
+    - id: ENSG00000119927
+    - name: G_ENSG00000119927
+  - !!omap
     - id: ENSG00000119938
     - name: G_ENSG00000119938
     - annotation: !!omap
@@ -17133,6 +18609,9 @@
       - ncbigene: '84265'
       - sbo: SBO:0000243
       - uniprot: Q9BT43
+  - !!omap
+    - id: ENSG00000122912
+    - name: G_ENSG00000122912
   - !!omap
     - id: ENSG00000122971
     - name: G_ENSG00000122971
@@ -17417,6 +18896,9 @@
       - ncbigene: '79902'
       - sbo: SBO:0000243
       - uniprot: Q9BW27
+  - !!omap
+    - id: ENSG00000125454
+    - name: G_ENSG00000125454
   - !!omap
     - id: ENSG00000125630
     - name: G_ENSG00000125630
@@ -18058,6 +19540,9 @@
       - sbo: SBO:0000243
       - uniprot: P24311
   - !!omap
+    - id: ENSG00000131459
+    - name: G_ENSG00000131459
+  - !!omap
     - id: ENSG00000131473
     - name: G_ENSG00000131473
     - annotation: !!omap
@@ -18443,6 +19928,9 @@
       - ncbigene: '3158'
       - sbo: SBO:0000243
       - uniprot: P54868
+  - !!omap
+    - id: ENSG00000134255
+    - name: G_ENSG00000134255
   - !!omap
     - id: ENSG00000134324
     - name: G_ENSG00000134324
@@ -19052,6 +20540,9 @@
       - sbo: SBO:0000243
       - uniprot: P07814
   - !!omap
+    - id: ENSG00000136810
+    - name: G_ENSG00000136810
+  - !!omap
     - id: ENSG00000136856
     - name: G_ENSG00000136856
     - annotation: !!omap
@@ -19148,6 +20639,9 @@
       - sbo: SBO:0000243
       - uniprot: Q9GZS1
   - !!omap
+    - id: ENSG00000138018
+    - name: G_ENSG00000138018
+  - !!omap
     - id: ENSG00000138030
     - name: G_ENSG00000138030
     - annotation: !!omap
@@ -19187,6 +20681,9 @@
       - ncbigene: '130752'
       - sbo: SBO:0000243
       - uniprot: Q5I0G3
+  - !!omap
+    - id: ENSG00000138678
+    - name: G_ENSG00000138678
   - !!omap
     - id: ENSG00000138750
     - name: G_ENSG00000138750
@@ -19268,6 +20765,9 @@
       - ncbigene: '27068'
       - sbo: SBO:0000243
       - uniprot: Q9H2U2
+  - !!omap
+    - id: ENSG00000139163
+    - name: G_ENSG00000139163
   - !!omap
     - id: ENSG00000139180
     - name: G_ENSG00000139180
@@ -19985,6 +21485,9 @@
       - sbo: SBO:0000243
       - uniprot: P30613
   - !!omap
+    - id: ENSG00000143753
+    - name: G_ENSG00000143753
+  - !!omap
     - id: ENSG00000143797
     - name: G_ENSG00000143797
     - annotation: !!omap
@@ -20008,6 +21511,12 @@
       - ncbigene: '129642'
       - sbo: SBO:0000243
       - uniprot: Q6ZWT7
+  - !!omap
+    - id: ENSG00000143811
+    - name: G_ENSG00000143811
+  - !!omap
+    - id: ENSG00000143845
+    - name: G_ENSG00000143845
   - !!omap
     - id: ENSG00000144231
     - name: G_ENSG00000144231
@@ -20112,6 +21621,9 @@
       - ncbigene: '4726'
       - sbo: SBO:0000243
       - uniprot: O75380
+  - !!omap
+    - id: ENSG00000146066
+    - name: G_ENSG00000146066
   - !!omap
     - id: ENSG00000146151
     - name: G_ENSG00000146151
@@ -20555,6 +22067,9 @@
       - sbo: SBO:0000243
       - uniprot: Q9H6E5
   - !!omap
+    - id: ENSG00000149084
+    - name: G_ENSG00000149084
+  - !!omap
     - id: ENSG00000149091
     - name: G_ENSG00000149091
     - annotation: !!omap
@@ -20782,6 +22297,9 @@
       - sbo: SBO:0000243
       - uniprot: Q9H0I9
   - !!omap
+    - id: ENSG00000151229
+    - name: G_ENSG00000151229
+  - !!omap
     - id: ENSG00000151366
     - name: G_ENSG00000151366
     - annotation: !!omap
@@ -20832,6 +22350,9 @@
       - ncbigene: '10873'
       - sbo: SBO:0000243
       - uniprot: Q16798
+  - !!omap
+    - id: ENSG00000151498
+    - name: G_ENSG00000151498
   - !!omap
     - id: ENSG00000151726
     - name: G_ENSG00000151726
@@ -21647,6 +23168,9 @@
       - sbo: SBO:0000243
       - uniprot: P16118
   - !!omap
+    - id: ENSG00000158669
+    - name: G_ENSG00000158669
+  - !!omap
     - id: ENSG00000158864
     - name: G_ENSG00000158864
     - annotation: !!omap
@@ -21825,6 +23349,9 @@
       - ncbigene: '3099'
       - sbo: SBO:0000243
       - uniprot: P52789
+  - !!omap
+    - id: ENSG00000159423
+    - name: G_ENSG00000159423
   - !!omap
     - id: ENSG00000159445
     - name: G_ENSG00000159445
@@ -22057,6 +23584,9 @@
       - sbo: SBO:0000243
       - uniprot: P52790
   - !!omap
+    - id: ENSG00000161217
+    - name: G_ENSG00000161217
+  - !!omap
     - id: ENSG00000161267
     - name: G_ENSG00000161267
     - annotation: !!omap
@@ -22138,6 +23668,9 @@
       - ncbigene: '51728'
       - sbo: SBO:0000243
       - uniprot: Q9Y2Y1
+  - !!omap
+    - id: ENSG00000162368
+    - name: G_ENSG00000162368
   - !!omap
     - id: ENSG00000162407
     - name: G_ENSG00000162407
@@ -22286,6 +23819,9 @@
       - sbo: SBO:0000243
       - uniprot: P07148
   - !!omap
+    - id: ENSG00000163624
+    - name: G_ENSG00000163624
+  - !!omap
     - id: ENSG00000163686
     - name: G_ENSG00000163686
     - annotation: !!omap
@@ -22370,6 +23906,9 @@
       - sbo: SBO:0000243
       - uniprot: P29401
   - !!omap
+    - id: ENSG00000164023
+    - name: G_ENSG00000164023
+  - !!omap
     - id: ENSG00000164039
     - name: G_ENSG00000164039
     - annotation: !!omap
@@ -22393,6 +23932,9 @@
       - ncbigene: '56898'
       - sbo: SBO:0000243
       - uniprot: Q9BUT1
+  - !!omap
+    - id: ENSG00000164181
+    - name: G_ENSG00000164181
   - !!omap
     - id: ENSG00000164258
     - name: G_ENSG00000164258
@@ -22869,6 +24411,9 @@
       - sbo: SBO:0000243
       - uniprot: Q96MA6
   - !!omap
+    - id: ENSG00000165996
+    - name: G_ENSG00000165996
+  - !!omap
     - id: ENSG00000166035
     - name: G_ENSG00000166035
     - annotation: !!omap
@@ -22912,6 +24457,9 @@
       - ncbigene: '4714'
       - sbo: SBO:0000243
       - uniprot: O95169
+  - !!omap
+    - id: ENSG00000166224
+    - name: G_ENSG00000166224
   - !!omap
     - id: ENSG00000166391
     - name: G_ENSG00000166391
@@ -23126,6 +24674,9 @@
       - sbo: SBO:0000243
       - uniprot: O75964
   - !!omap
+    - id: ENSG00000167325
+    - name: G_ENSG00000167325
+  - !!omap
     - id: ENSG00000167468
     - name: G_ENSG00000167468
     - annotation: !!omap
@@ -23300,6 +24851,9 @@
       - ncbigene: '63826'
       - sbo: SBO:0000243
       - uniprot: Q9GZT4
+  - !!omap
+    - id: ENSG00000167769
+    - name: G_ENSG00000167769
   - !!omap
     - id: ENSG00000167792
     - name: G_ENSG00000167792
@@ -23515,6 +25069,9 @@
       - ncbigene: '5162'
       - sbo: SBO:0000243
       - uniprot: P11177
+  - !!omap
+    - id: ENSG00000168350
+    - name: G_ENSG00000168350
   - !!omap
     - id: ENSG00000168495
     - name: G_ENSG00000168495
@@ -23958,6 +25515,9 @@
       - sbo: SBO:0000243
       - uniprot: Q8TF08
   - !!omap
+    - id: ENSG00000170522
+    - name: G_ENSG00000170522
+  - !!omap
     - id: ENSG00000170525
     - name: G_ENSG00000170525
     - annotation: !!omap
@@ -24193,6 +25753,9 @@
       - ncbigene: '2110'
       - sbo: SBO:0000243
       - uniprot: Q16134
+  - !!omap
+    - id: ENSG00000171848
+    - name: G_ENSG00000171848
   - !!omap
     - id: ENSG00000171885
     - name: G_ENSG00000171885
@@ -24734,6 +26297,9 @@
       - sbo: SBO:0000243
       - uniprot: Q86Y39
   - !!omap
+    - id: ENSG00000174915
+    - name: G_ENSG00000174915
+  - !!omap
     - id: ENSG00000175003
     - name: G_ENSG00000175003
   - !!omap
@@ -24853,6 +26419,9 @@
       - sbo: SBO:0000243
       - uniprot: P10176
   - !!omap
+    - id: ENSG00000177076
+    - name: G_ENSG00000177076
+  - !!omap
     - id: ENSG00000177156
     - name: G_ENSG00000177156
     - annotation: !!omap
@@ -24938,6 +26507,9 @@
       - ncbigene: '79751'
       - sbo: SBO:0000243
       - uniprot: Q9H936
+  - !!omap
+    - id: ENSG00000177646
+    - name: G_ENSG00000177646
   - !!omap
     - id: ENSG00000177666
     - name: G_ENSG00000177666
@@ -25142,6 +26714,9 @@
       - ncbigene: '5464'
       - sbo: SBO:0000243
       - uniprot: Q15181
+  - !!omap
+    - id: ENSG00000181035
+    - name: G_ENSG00000181035
   - !!omap
     - id: ENSG00000181192
     - name: G_ENSG00000181192
@@ -25433,6 +27008,9 @@
       - sbo: SBO:0000243
       - uniprot: Q8N1Q1
   - !!omap
+    - id: ENSG00000185813
+    - name: G_ENSG00000185813
+  - !!omap
     - id: ENSG00000186010
     - name: G_ENSG00000186010
     - annotation: !!omap
@@ -25517,6 +27095,9 @@
       - uniprot:
         - P0DPB6
         - P0DPB5
+  - !!omap
+    - id: ENSG00000186281
+    - name: G_ENSG00000186281
   - !!omap
     - id: ENSG00000186334
     - name: G_ENSG00000186334
@@ -25607,6 +27188,12 @@
       - ncbigene: '124'
       - sbo: SBO:0000243
       - uniprot: P07327
+  - !!omap
+    - id: ENSG00000188611
+    - name: G_ENSG00000188611
+  - !!omap
+    - id: ENSG00000188921
+    - name: G_ENSG00000188921
   - !!omap
     - id: ENSG00000189043
     - name: G_ENSG00000189043
@@ -25812,6 +27399,9 @@
       - sbo: SBO:0000243
       - uniprot: Q6PXP3
   - !!omap
+    - id: ENSG00000197355
+    - name: G_ENSG00000197355
+  - !!omap
     - id: ENSG00000197416
     - name: G_ENSG00000197416
     - annotation: !!omap
@@ -25883,6 +27473,9 @@
       - sbo: SBO:0000243
       - uniprot: Q96AT9
   - !!omap
+    - id: ENSG00000197763
+    - name: G_ENSG00000197763
+  - !!omap
     - id: ENSG00000197894
     - name: G_ENSG00000197894
     - annotation: !!omap
@@ -25911,6 +27504,9 @@
       - ncbigene: '128'
       - sbo: SBO:0000243
       - uniprot: P11766
+  - !!omap
+    - id: ENSG00000197977
+    - name: G_ENSG00000197977
   - !!omap
     - id: ENSG00000198074
     - name: G_ENSG00000198074
@@ -25975,6 +27571,15 @@
       - ncbigene: '127'
       - sbo: SBO:0000243
       - uniprot: P08319
+  - !!omap
+    - id: ENSG00000198380
+    - name: G_ENSG00000198380
+  - !!omap
+    - id: ENSG00000198431
+    - name: G_ENSG00000198431
+  - !!omap
+    - id: ENSG00000198650
+    - name: G_ENSG00000198650
   - !!omap
     - id: ENSG00000198695
     - name: G_ENSG00000198695
@@ -26159,6 +27764,9 @@
       - sbo: SBO:0000243
       - uniprot: P00414
   - !!omap
+    - id: ENSG00000198964
+    - name: G_ENSG00000198964
+  - !!omap
     - id: ENSG00000203805
     - name: G_ENSG00000203805
     - annotation: !!omap
@@ -26305,6 +27913,12 @@
       - ncbigene: '1375'
       - sbo: SBO:0000243
       - uniprot: Q92523
+  - !!omap
+    - id: ENSG00000205678
+    - name: G_ENSG00000205678
+  - !!omap
+    - id: ENSG00000206527
+    - name: G_ENSG00000206527
   - !!omap
     - id: ENSG00000211445
     - name: G_ENSG00000211445
