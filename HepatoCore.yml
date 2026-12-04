@@ -7447,6 +7447,7 @@
       - AUTHORS: PMID:5114731;PMID:5655259;PMID:6054986
       - Confidence Level: '0'
       - Pathway: fructose metabolism
+      - comment: allow fructose to glycolysis
       - in_metatlas: 'True'
     - annotation: !!omap
       - bigg.reaction: FBA2
@@ -11543,6 +11544,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Pathway: beta oxidation
+      - comment: carnitine antiporter instead of MAR00102
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0011
@@ -11702,6 +11704,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Pathway: mitochondrial transport
+      - comment: added &apos;magical&apos; PEP export (needed)
       - in_metatlas: 'False'
 - genes:
   - !!omap
