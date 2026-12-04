@@ -906,27 +906,6 @@
           </rdf:RDF>
         </annotation>
       </species>
-      <species metaid="meta_M_MAM01450r" sboTerm="SBO:0000247" id="M_MAM01450r" name="cholesterol" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H46O">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_M_MAM01450r">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/bigg.metabolite/chsterol"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kegg.compound/C00187"/>
-                  <rdf:li rdf:resource="https://identifiers.org/hmdb/HMDB0000067"/>
-                  <rdf:li rdf:resource="https://identifiers.org/chebi/CHEBI:1307929"/>
-                  <rdf:li rdf:resource="https://identifiers.org/pubchem.compound/11025495"/>
-                  <rdf:li rdf:resource="https://identifiers.org/lipidmaps/LMST01010001"/>
-                  <rdf:li rdf:resource="https://identifiers.org/vmhmetabolite/chsterol"/>
-                  <rdf:li rdf:resource="https://identifiers.org/metanetx.chemical/MNXM103"/>
-                  <rdf:li rdf:resource="https://identifiers.org/inchi/InChI=1S/C27H46O/c1-18(2)7-6-8-19(3)23-11-12-24-22-10-9-20-17-21(28)13-15-26(20,4)25(22)14-16-27(23,24)5/h9,18-19,21-25,28H,6-8,10-17H2,1-5H3/t19-,21+,22+,23-,24+,25+,26+,27-/m1/s1"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-      </species>
       <species metaid="meta_M_MAM01450e" sboTerm="SBO:0000247" id="M_MAM01450e" name="cholesterol" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H46O">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -5468,25 +5447,10 @@
       </species>
       <species id="M_MAM00180c" name="(S)-dihydroorotate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C5H5N2O4"/>
       <species id="M_MAM00569c" name="2,3-bisphospho-D-glycerate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-5" fbc:chemicalFormula="C3H3O10P2"/>
-      <species id="M_MAM01639c" name="dAMP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C10H12N5O6P"/>
-      <species id="M_MAM01644c" name="dCMP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C9H12N3O7P"/>
-      <species id="M_MAM02016c" name="GMP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C10H12N5O8P"/>
       <species id="M_MAM02725c" name="phenylpyruvate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C9H7O3"/>
-      <species id="M_MAM03109c" name="UDP-glucuronate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C15H19N2O18P2"/>
-      <species id="M_MAM03111c" name="UDP-N-acetylglucosamine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C17H25N3O17P2"/>
       <species id="M_MAM10015c" name="metabolite_pool_biomass" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0"/>
-      <species id="M_MAM01637c" name="dADP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C10H12N5O9P2"/>
-      <species id="M_MAM01642c" name="dATP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C10H12N5O12P3"/>
-      <species id="M_MAM02666c" name="oxidized thioredoxin" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C525H814N128O160S8"/>
-      <species id="M_MAM02990c" name="thioredoxin" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C525H816N128O160S8"/>
       <species id="M_MAM02559c" name="N-carbamoyl-L-aspartate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C5H6N2O5"/>
       <species id="M_MAM01420c" name="carbamoyl-phosphate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="CH2NO5P"/>
-      <species id="M_MAM02528c" name="N-acetylglucosamine-1-phosphate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C8H14NO9P"/>
-      <species id="M_MAM02529c" name="N-acetylglucosamine-6-phosphate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C8H14NO9P"/>
-      <species id="M_MAM01963c" name="glucosamine-6-phosphate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C6H13NO8P"/>
-      <species id="M_MAM01424c" name="CDP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C9H12N3O11P2"/>
-      <species id="M_MAM01590c" name="CMP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C9H12N3O8P"/>
-      <species id="M_MAM01643c" name="dCDP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C9H12N3O10P2"/>
       <species id="M_MAM02374m" name="L-glutamate 5-semialdehyde" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C5H9NO3"/>
       <species id="M_MAM02374c" name="L-glutamate 5-semialdehyde" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C5H9NO3"/>
       <species id="M_MAM00559c" name="1-pyrroline-5-carboxylate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C5H6NO2"/>
@@ -5496,6 +5460,11 @@
       <species id="M_MAM01645m" name="dCTP" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C9H12N3O13P3"/>
       <species id="M_MAM01643m" name="dCDP" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C9H12N3O10P2"/>
       <species id="M_MAM02759m" name="PPi" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="HO7P2"/>
+      <species id="M_MAM01643c" name="dCDP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C9H12N3O10P2"/>
+      <species id="M_MAM01424c" name="CDP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-3" fbc:chemicalFormula="C9H12N3O11P2"/>
+      <species id="M_MAM01756c" name="dUTP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C9H11N2O14P3"/>
+      <species id="M_MAM01756m" name="dUTP" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C9H11N2O14P3"/>
+      <species id="M_MAM01590c" name="CMP" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C9H12N3O8P"/>
       <species id="M_MAM01589c" name="CL pool" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="C13H16O17P2R4"/>
       <species id="M_MAM02684c" name="PC-LD pool" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C10H18NO8PR2"/>
       <species id="M_MAM02685c" name="PE-LD pool" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C7H12NO8PR2"/>
@@ -5537,8 +5506,42 @@
       <species id="M_MAM02941c" name="stearoyl-CoA" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C39H66N7O17P3S"/>
       <species id="M_MAM02647c" name="oleoyl-CoA" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C39H64N7O17P3S"/>
       <species id="M_MAM03970c" name="biomass" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="X"/>
-      <species id="M_MAM10012c" name="cofactor_pool_biomass" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0"/>
       <species id="M_MAM03971e" name="biomass" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="X"/>
+      <species id="M_MAM02519c" name="Na+" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="Na"/>
+      <species id="M_MAM02519e" name="Na+" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="Na"/>
+      <species id="M_MAM02046e" name="HCO3-" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="CHO3"/>
+      <species id="M_MAM01513e" name="choline" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="C5H14NO"/>
+      <species id="M_MAM02751e" name="Pi" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-2" fbc:chemicalFormula="HO4P"/>
+      <species id="M_MAM01821c" name="Fe2+" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="2" fbc:chemicalFormula="Fe"/>
+      <species id="M_MAM01821e" name="Fe2+" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="2" fbc:chemicalFormula="Fe"/>
+      <species id="M_MAM02982c" name="thiamin" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="C12H17N4OS"/>
+      <species id="M_MAM02982e" name="thiamin" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="C12H17N4OS"/>
+      <species id="M_MAM02842c" name="riboflavin" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C17H20N4O6"/>
+      <species id="M_MAM02842e" name="riboflavin" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C17H20N4O6"/>
+      <species id="M_MAM02817c" name="pyridoxine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C8H11NO3"/>
+      <species id="M_MAM02817e" name="pyridoxine" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C8H11NO3"/>
+      <species id="M_MAM02583c" name="nicotinamide" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C6H6N2O"/>
+      <species id="M_MAM02583e" name="nicotinamide" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C6H6N2O"/>
+      <species id="M_MAM01830c" name="folate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C19H18N7O6"/>
+      <species id="M_MAM01830e" name="folate" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C19H18N7O6"/>
+      <species id="M_MAM02680c" name="pantothenate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C9H16NO5"/>
+      <species id="M_MAM02680e" name="pantothenate" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C9H16NO5"/>
+      <species id="M_MAM01401c" name="biotin" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C10H15N2O3S"/>
+      <species id="M_MAM01401e" name="biotin" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C10H15N2O3S"/>
+      <species id="M_MAM01629c" name="cystine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C6H12N2O4S2"/>
+      <species id="M_MAM01629e" name="cystine" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C6H12N2O4S2"/>
+      <species id="M_MAM02391c" name="linoleoyl-CoA" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C39H62N7O17P3S"/>
+      <species id="M_MAM01327c" name="alpha-tocopherol" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H50O2"/>
+      <species id="M_MAM01327e" name="alpha-tocopherol" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H50O2"/>
+      <species id="M_MAM01935c" name="gamma-tocopherol" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C28H48O2"/>
+      <species id="M_MAM01935e" name="gamma-tocopherol" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C28H48O2"/>
+      <species id="M_MAM02394c" name="lipoic acid" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C8H13O2S2"/>
+      <species id="M_MAM02394e" name="lipoic acid" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C8H13O2S2"/>
+      <species id="M_MAM01361c" name="aquacob(III)alamin" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="C62H90CoN13O15P"/>
+      <species id="M_MAM01361e" name="aquacob(III)alamin" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="1" fbc:chemicalFormula="C62H90CoN13O15P"/>
+      <species id="M_MAM01833e" name="formate" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="CH1O2"/>
+      <species id="M_MAM02833c" name="retinoate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C20H27O2"/>
+      <species id="M_MAM02833e" name="retinoate" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C20H27O2"/>
     </listOfSpecies>
     <listOfParameters>
       <parameter sboTerm="SBO:0000626" id="cobra_default_lb" value="-1000" constant="true"/>
@@ -13534,7 +13537,7 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
           <speciesReference species="M_MAM01450e" stoichiometry="1" constant="true"/>
         </listOfReactants>
       </reaction>
-      <reaction metaid="meta_R_MAR13081" sboTerm="SBO:0000185" id="R_MAR13081" name="CYOOm3i" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_0_bound">
+      <reaction metaid="meta_R_MAR13081" sboTerm="SBO:0000185" id="R_MAR13081" name="CYOOm3i" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <notes>
           <html xmlns="http://www.w3.org/1999/xhtml">
             <p>Confidence Level: 2</p>
@@ -17044,39 +17047,27 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
         <listOfReactants>
           <speciesReference species="M_MAM00180c" stoichiometry="0.0043" constant="true"/>
           <speciesReference species="M_MAM00569c" stoichiometry="0.0014" constant="true"/>
-          <speciesReference species="M_MAM01639c" stoichiometry="0.0001" constant="true"/>
-          <speciesReference species="M_MAM01644c" stoichiometry="0.0002" constant="true"/>
           <speciesReference species="M_MAM02725c" stoichiometry="0.0102" constant="true"/>
-          <speciesReference species="M_MAM03109c" stoichiometry="0.0006" constant="true"/>
-          <speciesReference species="M_MAM03111c" stoichiometry="0.052" constant="true"/>
           <speciesReference species="M_MAM00913c" stoichiometry="0.0022" constant="true"/>
           <speciesReference species="M_MAM00916c" stoichiometry="0.0025" constant="true"/>
-          <speciesReference species="M_MAM01261c" stoichiometry="0.0002" constant="true"/>
-          <speciesReference species="M_MAM01285c" stoichiometry="0.0033" constant="true"/>
           <speciesReference species="M_MAM01306c" stoichiometry="0.0046" constant="true"/>
           <speciesReference species="M_MAM01307c" stoichiometry="0.0404" constant="true"/>
-          <speciesReference species="M_MAM01334c" stoichiometry="0.0002" constant="true"/>
           <speciesReference species="M_MAM01365c" stoichiometry="0.0015" constant="true"/>
           <speciesReference species="M_MAM01369c" stoichiometry="0.0012" constant="true"/>
           <speciesReference species="M_MAM01370c" stoichiometry="0.0865" constant="true"/>
-          <speciesReference species="M_MAM01371c" stoichiometry="0.0271" constant="true"/>
           <speciesReference species="M_MAM01587c" stoichiometry="0.0034" constant="true"/>
-          <speciesReference species="M_MAM01597c" stoichiometry="0.0234" constant="true"/>
-          <speciesReference species="M_MAM01623c" stoichiometry="0.0052" constant="true"/>
           <speciesReference species="M_MAM01628c" stoichiometry="0.0005" constant="true"/>
           <speciesReference species="M_MAM01690c" stoichiometry="0.0094" constant="true"/>
           <speciesReference species="M_MAM01841c" stoichiometry="0.0088" constant="true"/>
           <speciesReference species="M_MAM01845c" stoichiometry="0.0006" constant="true"/>
           <speciesReference species="M_MAM01862c" stoichiometry="0.0028" constant="true"/>
           <speciesReference species="M_MAM01939c" stoichiometry="0.0008" constant="true"/>
-          <speciesReference species="M_MAM01948c" stoichiometry="0.0002" constant="true"/>
           <speciesReference species="M_MAM01968c" stoichiometry="0.0039" constant="true"/>
           <speciesReference species="M_MAM01974c" stoichiometry="0.3694" constant="true"/>
           <speciesReference species="M_MAM01975c" stoichiometry="0.0998" constant="true"/>
           <speciesReference species="M_MAM01986c" stoichiometry="0.0215" constant="true"/>
           <speciesReference species="M_MAM02026c" stoichiometry="0.0179" constant="true"/>
           <speciesReference species="M_MAM02027c" stoichiometry="0.0001" constant="true"/>
-          <speciesReference species="M_MAM02034c" stoichiometry="0.0039" constant="true"/>
           <speciesReference species="M_MAM02125c" stoichiometry="0.0024" constant="true"/>
           <speciesReference species="M_MAM02183c" stoichiometry="0.0002" constant="true"/>
           <speciesReference species="M_MAM02184c" stoichiometry="0.0102" constant="true"/>
@@ -17084,10 +17075,6 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
           <speciesReference species="M_MAM02426c" stoichiometry="0.0029" constant="true"/>
           <speciesReference species="M_MAM02439c" stoichiometry="0.0081" constant="true"/>
           <speciesReference species="M_MAM02471c" stoichiometry="0.0037" constant="true"/>
-          <speciesReference species="M_MAM02552c" stoichiometry="0.0029" constant="true"/>
-          <speciesReference species="M_MAM02553c" stoichiometry="0.0004" constant="true"/>
-          <speciesReference species="M_MAM02554c" stoichiometry="0.0002" constant="true"/>
-          <speciesReference species="M_MAM02555c" stoichiometry="0.0004" constant="true"/>
           <speciesReference species="M_MAM02724c" stoichiometry="0.0049" constant="true"/>
           <speciesReference species="M_MAM02770c" stoichiometry="0.0071" constant="true"/>
           <speciesReference species="M_MAM02819c" stoichiometry="0.034" constant="true"/>
@@ -17096,9 +17083,6 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
           <speciesReference species="M_MAM02993c" stoichiometry="0.0388" constant="true"/>
           <speciesReference species="M_MAM03089c" stoichiometry="0.001" constant="true"/>
           <speciesReference species="M_MAM03101c" stoichiometry="0.0054" constant="true"/>
-          <speciesReference species="M_MAM03106c" stoichiometry="0.0008" constant="true"/>
-          <speciesReference species="M_MAM03108c" stoichiometry="0.0088" constant="true"/>
-          <speciesReference species="M_MAM03130c" stoichiometry="0.0102" constant="true"/>
           <speciesReference species="M_MAM03135c" stoichiometry="0.0088" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -17119,97 +17103,6 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000120053"/>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000125166"/>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000198650"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04480" name="ATP:dAMP phosphotransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01637c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01285c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01371c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01639c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000004455"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000072778"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000085231"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000087008"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000106992"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000117054"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000140057"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000147853"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000151498"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000154027"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000155085"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000162433"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000165695"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000177646"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04487" name="dATP:D-glucose 6-phosphotransferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01642c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01965c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01637c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01968c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000156510"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000156515"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000159399"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000160883"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04611" name="2&apos;-deoxyadenosine 5&apos;-triphosphate:oxydized-thioredoxin 2&apos;-oxidoreductase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM02990c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01371c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM02666c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01642c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02040c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:and>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000048392"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000100348"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000167325"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000171848"/>
-            </fbc:and>
-            <fbc:and>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000048392"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000136810"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000167325"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000171848"/>
-            </fbc:and>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR03931" name="NADPH:oxidized-thioredoxin oxidoreductase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02555c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02666c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM02554c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02990c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000197763"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000198431"/>
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
@@ -17273,131 +17166,6 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000172331"/>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000226784"/>
           </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04122" name="UDP-glucose:NAD+ 6-oxidoreductase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM02040c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02552c" stoichiometry="2" constant="true"/>
-          <speciesReference species="M_MAM03108c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM02039c" stoichiometry="3" constant="true"/>
-          <speciesReference species="M_MAM02553c" stoichiometry="2" constant="true"/>
-          <speciesReference species="M_MAM03109c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000109814"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04158" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM02528c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM03130c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM02759c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM03111c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000117143"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000197355"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04631" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM02529c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM02528c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000013375"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04628" name="acetyl-CoA:D-glucosamine-6-phosphate N-acetyltransferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01963c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01261c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01597c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02529c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000100522"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04300" name="L-glutamine:D-fructose-6-phosphate isomerase (deaminating)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01845c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01975c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01963c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01974c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000131459"/>
-            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000198380"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR08465" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01424c" stoichiometry="2" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01590c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM01623c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000162368"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR04619" name="2&apos;-deoxycytidine diphosphate:oxidized-thioredoxin 2&apos;-oxidoreductase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01424c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02990c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01643c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02040c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM02666c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:and>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000048392"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000100348"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000167325"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000171848"/>
-            </fbc:and>
-            <fbc:and>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000048392"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000136810"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000167325"/>
-              <fbc:geneProductRef fbc:geneProduct="G_ENSG00000171848"/>
-            </fbc:and>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction id="R_MAR08456" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <listOfReactants>
-          <speciesReference species="M_MAM01643c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM03106c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_MAM01644c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_MAM03130c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000162368"/>
         </fbc:geneProductAssociation>
       </reaction>
       <reaction id="R_MAR03806" name="L-glutamate gamma-semialdehyde:NAD+ oxidoreductase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
@@ -17550,8 +17318,8 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
       </reaction>
       <reaction id="R_MAR07826" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <listOfReactants>
-          <speciesReference species="M_MAM01371m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_MAM01643c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01371m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_MAM01371c" stoichiometry="1" constant="true"/>
@@ -17576,6 +17344,58 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000067225"/>
             <fbc:geneProductRef fbc:geneProduct="G_ENSG00000143627"/>
           </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR20149" name="MAR20149" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01756m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01623c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01756c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01623m" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000114120"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR06340" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01371m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01756c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01371c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01756m" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000125454"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR20164" name="MAR20164" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01623c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01623m" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000114120"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000171612"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR08465" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01424c" stoichiometry="2" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01590c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01623c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000162368"/>
         </fbc:geneProductAssociation>
       </reaction>
       <reaction id="R_MAR10063" name="Lipid pool for biomass reaction" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
@@ -17967,6 +17787,19 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
+      <reaction id="R_MAR00627" name="Phsophatidyl-L-serine carboxy-lyase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02808c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01596c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02685c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000241878"/>
+        </fbc:geneProductAssociation>
+      </reaction>
       <reaction id="R_MAR00592" name="acyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <listOfReactants>
           <speciesReference species="M_MAM10006c" stoichiometry="1" constant="true"/>
@@ -18279,6 +18112,331 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
         <listOfReactants>
           <speciesReference species="M_MAM03971e" stoichiometry="1" constant="true"/>
         </listOfReactants>
+      </reaction>
+      <reaction id="R_MAR05324" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02519e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02471e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02519c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02471c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000072041"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000111371"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000134294"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000139209"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000174358"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000197375"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR05448" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02046c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519c" stoichiometry="2" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02046e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519e" stoichiometry="2" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000080493"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000188687"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR09078" name="Exchange of HCO3-" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02046e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+      </reaction>
+      <reaction id="R_MAR09083" name="Exchange of choline" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01513e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+      </reaction>
+      <reaction id="R_MAR04954" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01513c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01513e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000070214"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000112499"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000129353"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000137968"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000143036"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000175003"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000197375"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000204385"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR06057" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02751e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02519c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02751c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000124568"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR05987" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01821e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01821c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000018280"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000110911"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000138449"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR11433" name="Thiamine Transport in via Proton Antiport" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02982e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02982c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000117479"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000135917"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR06505" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02842c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02842e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="R_MAR04993" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02817c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02817e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="R_MAR04969" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02583c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02583e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="R_MAR09885" name="Folate Transport by OATP" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01830e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02046c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01830c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02046e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000084453"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000134538"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR09057" name="Transport of (R)-Pantothenate" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02680e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02680c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="R_MAR00095" name="Biotin Uptake (Antiport)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01401e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01401c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000135917"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR05328" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01370e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01370c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000079215"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000105143"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000106688"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000110436"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000178537"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR09606" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01986e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01986c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000017483"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR06887" name="Transport of L-Cysteine with Symport of Sodium And Antiport of Proton by Snat5 Transporter" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01628e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01628c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02039e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000017483"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR04931" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01629e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01974c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01629c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01974e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:and>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000151012"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000168003"/>
+          </fbc:and>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR07152" name="Uptake of Linoleic Acid" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01371c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01597c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02387e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02391c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01334c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02759c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000167114"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR06474" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01327c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01327e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:and>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000015520"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000073060"/>
+          </fbc:and>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR06462" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01935c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01935e" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="R_MAR09608" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02394e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519e" stoichiometry="2" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02394c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02519c" stoichiometry="2" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_ENSG00000138074"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR08612" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM01361e" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01361c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="R_MAR06040" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02833e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM01833c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM01833e" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_MAM02833c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000100156"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000108932"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000118596"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000141526"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000155380"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000168679"/>
+            <fbc:geneProductRef fbc:geneProduct="G_ENSG00000170190"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction id="R_MAR08987" name="Diphopshate Transporter, Mitochondrial" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <listOfReactants>
+          <speciesReference species="M_MAM02759c" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_MAM02759m" stoichiometry="1" constant="true"/>
+        </listOfProducts>
       </reaction>
     </listOfReactions>
     <fbc:listOfObjectives fbc:activeObjective="obj">
@@ -36890,42 +37048,25 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
       <fbc:geneProduct fbc:id="G_ENSG00000149742" fbc:name="G_ENSG00000149742" fbc:label="G_ENSG00000149742"/>
       <fbc:geneProduct fbc:id="G_ENSG00000197208" fbc:name="G_ENSG00000197208" fbc:label="G_ENSG00000197208"/>
       <fbc:geneProduct fbc:id="G_ENSG00000198650" fbc:name="G_ENSG00000198650" fbc:label="G_ENSG00000198650"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000087008" fbc:name="G_ENSG00000087008" fbc:label="G_ENSG00000087008"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000072778" fbc:name="G_ENSG00000072778" fbc:label="G_ENSG00000072778"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000151498" fbc:name="G_ENSG00000151498" fbc:label="G_ENSG00000151498"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000177646" fbc:name="G_ENSG00000177646" fbc:label="G_ENSG00000177646"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000171848" fbc:name="G_ENSG00000171848" fbc:label="G_ENSG00000171848"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000100348" fbc:name="G_ENSG00000100348" fbc:label="G_ENSG00000100348"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000167325" fbc:name="G_ENSG00000167325" fbc:label="G_ENSG00000167325"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000048392" fbc:name="G_ENSG00000048392" fbc:label="G_ENSG00000048392"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000136810" fbc:name="G_ENSG00000136810" fbc:label="G_ENSG00000136810"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000198431" fbc:name="G_ENSG00000198431" fbc:label="G_ENSG00000198431"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000197763" fbc:name="G_ENSG00000197763" fbc:label="G_ENSG00000197763"/>
       <fbc:geneProduct fbc:id="G_ENSG00000084774" fbc:name="G_ENSG00000084774" fbc:label="G_ENSG00000084774"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000109814" fbc:name="G_ENSG00000109814" fbc:label="G_ENSG00000109814"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000197355" fbc:name="G_ENSG00000197355" fbc:label="G_ENSG00000197355"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000117143" fbc:name="G_ENSG00000117143" fbc:label="G_ENSG00000117143"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000013375" fbc:name="G_ENSG00000013375" fbc:label="G_ENSG00000013375"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000100522" fbc:name="G_ENSG00000100522" fbc:label="G_ENSG00000100522"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000198380" fbc:name="G_ENSG00000198380" fbc:label="G_ENSG00000198380"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000131459" fbc:name="G_ENSG00000131459" fbc:label="G_ENSG00000131459"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000162368" fbc:name="G_ENSG00000162368" fbc:label="G_ENSG00000162368"/>
       <fbc:geneProduct fbc:id="G_ENSG00000159423" fbc:name="G_ENSG00000159423" fbc:label="G_ENSG00000159423"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000143811" fbc:name="G_ENSG00000143811" fbc:label="G_ENSG00000143811"/>
       <fbc:geneProduct fbc:id="G_ENSG00000104524" fbc:name="G_ENSG00000104524" fbc:label="G_ENSG00000104524"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000143811" fbc:name="G_ENSG00000143811" fbc:label="G_ENSG00000143811"/>
       <fbc:geneProduct fbc:id="G_ENSG00000023909" fbc:name="G_ENSG00000023909" fbc:label="G_ENSG00000023909"/>
       <fbc:geneProduct fbc:id="G_ENSG00000001084" fbc:name="G_ENSG00000001084" fbc:label="G_ENSG00000001084"/>
       <fbc:geneProduct fbc:id="G_ENSG00000100983" fbc:name="G_ENSG00000100983" fbc:label="G_ENSG00000100983"/>
       <fbc:geneProduct fbc:id="G_ENSG00000114120" fbc:name="G_ENSG00000114120" fbc:label="G_ENSG00000114120"/>
       <fbc:geneProduct fbc:id="G_ENSG00000125454" fbc:name="G_ENSG00000125454" fbc:label="G_ENSG00000125454"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000171612" fbc:name="G_ENSG00000171612" fbc:label="G_ENSG00000171612"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000162368" fbc:name="G_ENSG00000162368" fbc:label="G_ENSG00000162368"/>
       <fbc:geneProduct fbc:id="G_ENSG00000163624" fbc:name="G_ENSG00000163624" fbc:label="G_ENSG00000163624"/>
       <fbc:geneProduct fbc:id="G_ENSG00000101290" fbc:name="G_ENSG00000101290" fbc:label="G_ENSG00000101290"/>
       <fbc:geneProduct fbc:id="G_ENSG00000087157" fbc:name="G_ENSG00000087157" fbc:label="G_ENSG00000087157"/>
       <fbc:geneProduct fbc:id="G_ENSG00000110536" fbc:name="G_ENSG00000110536" fbc:label="G_ENSG00000110536"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000158669" fbc:name="G_ENSG00000158669" fbc:label="G_ENSG00000158669"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000138678" fbc:name="G_ENSG00000138678" fbc:label="G_ENSG00000138678"/>
       <fbc:geneProduct fbc:id="G_ENSG00000119927" fbc:name="G_ENSG00000119927" fbc:label="G_ENSG00000119927"/>
       <fbc:geneProduct fbc:id="G_ENSG00000186281" fbc:name="G_ENSG00000186281" fbc:label="G_ENSG00000186281"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000138678" fbc:name="G_ENSG00000138678" fbc:label="G_ENSG00000138678"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000158669" fbc:name="G_ENSG00000158669" fbc:label="G_ENSG00000158669"/>
       <fbc:geneProduct fbc:id="G_ENSG00000088766" fbc:name="G_ENSG00000088766" fbc:label="G_ENSG00000088766"/>
       <fbc:geneProduct fbc:id="G_ENSG00000181035" fbc:name="G_ENSG00000181035" fbc:label="G_ENSG00000181035"/>
       <fbc:geneProduct fbc:id="G_ENSG00000122912" fbc:name="G_ENSG00000122912" fbc:label="G_ENSG00000122912"/>
@@ -36940,35 +37081,65 @@ https://github.com/SysBioChalmers/Human-GEM/issues/673</p>
       <fbc:geneProduct fbc:id="G_ENSG00000185813" fbc:name="G_ENSG00000185813" fbc:label="G_ENSG00000185813"/>
       <fbc:geneProduct fbc:id="G_ENSG00000139163" fbc:name="G_ENSG00000139163" fbc:label="G_ENSG00000139163"/>
       <fbc:geneProduct fbc:id="G_ENSG00000143845" fbc:name="G_ENSG00000143845" fbc:label="G_ENSG00000143845"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000241878" fbc:name="G_ENSG00000241878" fbc:label="G_ENSG00000241878"/>
       <fbc:geneProduct fbc:id="G_ENSG00000151229" fbc:name="G_ENSG00000151229" fbc:label="G_ENSG00000151229"/>
       <fbc:geneProduct fbc:id="G_ENSG00000103502" fbc:name="G_ENSG00000103502" fbc:label="G_ENSG00000103502"/>
       <fbc:geneProduct fbc:id="G_ENSG00000072210" fbc:name="G_ENSG00000072210" fbc:label="G_ENSG00000072210"/>
       <fbc:geneProduct fbc:id="G_ENSG00000166224" fbc:name="G_ENSG00000166224" fbc:label="G_ENSG00000166224"/>
       <fbc:geneProduct fbc:id="G_ENSG00000104763" fbc:name="G_ENSG00000104763" fbc:label="G_ENSG00000104763"/>
       <fbc:geneProduct fbc:id="G_ENSG00000167769" fbc:name="G_ENSG00000167769" fbc:label="G_ENSG00000167769"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000188611" fbc:name="G_ENSG00000188611" fbc:label="G_ENSG00000188611"/>
       <fbc:geneProduct fbc:id="G_ENSG00000177076" fbc:name="G_ENSG00000177076" fbc:label="G_ENSG00000177076"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000188611" fbc:name="G_ENSG00000188611" fbc:label="G_ENSG00000188611"/>
       <fbc:geneProduct fbc:id="G_ENSG00000078124" fbc:name="G_ENSG00000078124" fbc:label="G_ENSG00000078124"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000143753" fbc:name="G_ENSG00000143753" fbc:label="G_ENSG00000143753"/>
       <fbc:geneProduct fbc:id="G_ENSG00000168350" fbc:name="G_ENSG00000168350" fbc:label="G_ENSG00000168350"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000143753" fbc:name="G_ENSG00000143753" fbc:label="G_ENSG00000143753"/>
       <fbc:geneProduct fbc:id="G_ENSG00000164023" fbc:name="G_ENSG00000164023" fbc:label="G_ENSG00000164023"/>
       <fbc:geneProduct fbc:id="G_ENSG00000198964" fbc:name="G_ENSG00000198964" fbc:label="G_ENSG00000198964"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000164181" fbc:name="G_ENSG00000164181" fbc:label="G_ENSG00000164181"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000012660" fbc:name="G_ENSG00000012660" fbc:label="G_ENSG00000012660"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000197977" fbc:name="G_ENSG00000197977" fbc:label="G_ENSG00000197977"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000066322" fbc:name="G_ENSG00000066322" fbc:label="G_ENSG00000066322"/>
       <fbc:geneProduct fbc:id="G_ENSG00000119915" fbc:name="G_ENSG00000119915" fbc:label="G_ENSG00000119915"/>
       <fbc:geneProduct fbc:id="G_ENSG00000170522" fbc:name="G_ENSG00000170522" fbc:label="G_ENSG00000170522"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000012660" fbc:name="G_ENSG00000012660" fbc:label="G_ENSG00000012660"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000164181" fbc:name="G_ENSG00000164181" fbc:label="G_ENSG00000164181"/>
       <fbc:geneProduct fbc:id="G_ENSG00000118402" fbc:name="G_ENSG00000118402" fbc:label="G_ENSG00000118402"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000066322" fbc:name="G_ENSG00000066322" fbc:label="G_ENSG00000066322"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000197977" fbc:name="G_ENSG00000197977" fbc:label="G_ENSG00000197977"/>
       <fbc:geneProduct fbc:id="G_ENSG00000149084" fbc:name="G_ENSG00000149084" fbc:label="G_ENSG00000149084"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000074696" fbc:name="G_ENSG00000074696" fbc:label="G_ENSG00000074696"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000188921" fbc:name="G_ENSG00000188921" fbc:label="G_ENSG00000188921"/>
       <fbc:geneProduct fbc:id="G_ENSG00000146066" fbc:name="G_ENSG00000146066" fbc:label="G_ENSG00000146066"/>
       <fbc:geneProduct fbc:id="G_ENSG00000165996" fbc:name="G_ENSG00000165996" fbc:label="G_ENSG00000165996"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000188921" fbc:name="G_ENSG00000188921" fbc:label="G_ENSG00000188921"/>
       <fbc:geneProduct fbc:id="G_ENSG00000206527" fbc:name="G_ENSG00000206527" fbc:label="G_ENSG00000206527"/>
-      <fbc:geneProduct fbc:id="G_ENSG00000205678" fbc:name="G_ENSG00000205678" fbc:label="G_ENSG00000205678"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000074696" fbc:name="G_ENSG00000074696" fbc:label="G_ENSG00000074696"/>
       <fbc:geneProduct fbc:id="G_ENSG00000099797" fbc:name="G_ENSG00000099797" fbc:label="G_ENSG00000099797"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000205678" fbc:name="G_ENSG00000205678" fbc:label="G_ENSG00000205678"/>
       <fbc:geneProduct fbc:id="G_ENSG00000099194" fbc:name="G_ENSG00000099194" fbc:label="G_ENSG00000099194"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000134294" fbc:name="G_ENSG00000134294" fbc:label="G_ENSG00000134294"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000174358" fbc:name="G_ENSG00000174358" fbc:label="G_ENSG00000174358"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000072041" fbc:name="G_ENSG00000072041" fbc:label="G_ENSG00000072041"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000111371" fbc:name="G_ENSG00000111371" fbc:label="G_ENSG00000111371"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000197375" fbc:name="G_ENSG00000197375" fbc:label="G_ENSG00000197375"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000188687" fbc:name="G_ENSG00000188687" fbc:label="G_ENSG00000188687"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000080493" fbc:name="G_ENSG00000080493" fbc:label="G_ENSG00000080493"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000143036" fbc:name="G_ENSG00000143036" fbc:label="G_ENSG00000143036"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000070214" fbc:name="G_ENSG00000070214" fbc:label="G_ENSG00000070214"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000129353" fbc:name="G_ENSG00000129353" fbc:label="G_ENSG00000129353"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000112499" fbc:name="G_ENSG00000112499" fbc:label="G_ENSG00000112499"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000137968" fbc:name="G_ENSG00000137968" fbc:label="G_ENSG00000137968"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000204385" fbc:name="G_ENSG00000204385" fbc:label="G_ENSG00000204385"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000124568" fbc:name="G_ENSG00000124568" fbc:label="G_ENSG00000124568"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000138449" fbc:name="G_ENSG00000138449" fbc:label="G_ENSG00000138449"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000018280" fbc:name="G_ENSG00000018280" fbc:label="G_ENSG00000018280"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000110911" fbc:name="G_ENSG00000110911" fbc:label="G_ENSG00000110911"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000117479" fbc:name="G_ENSG00000117479" fbc:label="G_ENSG00000117479"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000135917" fbc:name="G_ENSG00000135917" fbc:label="G_ENSG00000135917"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000084453" fbc:name="G_ENSG00000084453" fbc:label="G_ENSG00000084453"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000134538" fbc:name="G_ENSG00000134538" fbc:label="G_ENSG00000134538"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000110436" fbc:name="G_ENSG00000110436" fbc:label="G_ENSG00000110436"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000106688" fbc:name="G_ENSG00000106688" fbc:label="G_ENSG00000106688"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000105143" fbc:name="G_ENSG00000105143" fbc:label="G_ENSG00000105143"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000079215" fbc:name="G_ENSG00000079215" fbc:label="G_ENSG00000079215"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000017483" fbc:name="G_ENSG00000017483" fbc:label="G_ENSG00000017483"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000151012" fbc:name="G_ENSG00000151012" fbc:label="G_ENSG00000151012"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000073060" fbc:name="G_ENSG00000073060" fbc:label="G_ENSG00000073060"/>
+      <fbc:geneProduct fbc:id="G_ENSG00000138074" fbc:name="G_ENSG00000138074" fbc:label="G_ENSG00000138074"/>
     </fbc:listOfGeneProducts>
     <groups:listOfGroups>
       <groups:group metaid="meta_G_group1" sboTerm="SBO:0000633" groups:id="G_group1" groups:name=" Arachidonic acid metabolism" groups:kind="partonomy"/>
