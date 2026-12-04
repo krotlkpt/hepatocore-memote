@@ -11493,7 +11493,7 @@
     - id: MARX0007
     - name: ''
     - metabolites: !!omap
-      - MAM01450r: 1.0
+      - MAM01450c: 1.0
       - MAM01451c: -1.0
       - MAM02040c: -1.0
       - MAM10005c: 1.0
@@ -11502,6 +11502,7 @@
     - gene_reaction_rule: ''
     - notes: !!omap
       - Pathway: towards cholesterol and ce
+      - comment: move cholesterol to cytosol
       - in_metatlas: 'False'
   - !!omap
     - id: MARX0008
